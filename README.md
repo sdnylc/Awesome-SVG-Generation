@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://awesome.re/badge.svg" />
   <img src="https://img.shields.io/badge/Survey-SVG%20Generation-7A4DFF" />
-  <img src="https://img.shields.io/badge/Topic-Visual%20Program%20Synthesis-FF6B6B" />
+  <img src="https://img.shields.io/badge/Topic-Structured%20Editable%20SVG-FF6B6B" />
   <img src="https://img.shields.io/badge/PRs-Welcome-2EA44F" />
   <img src="https://img.shields.io/github/stars/sdnylc/Awesome-SVG-Generation?style=social" />
   <img src="https://img.shields.io/github/forks/sdnylc/Awesome-SVG-Generation?style=social" />
@@ -12,17 +12,17 @@
 
 This repository accompanies our survey:
 
-> **From Image Vectorization to Visual Program Synthesis: A Comprehensive Survey on SVG Generation**  
-> Chen Liu, Yixin Su, Rui Zhang  
+> **Towards Structured and Editable SVG Generation: A Comprehensive Survey**<br>
+> Chen Liu, Yixin Su, Rui Zhang<br>
 > Huazhong University of Science and Technology
 
-Scalable Vector Graphics (SVG) generation is not merely image generation in another format. A high-quality SVG should be visually faithful, semantically aligned, syntactically valid, geometrically coherent, compact, and editable. Following the survey, this repository organizes SVG generation research by how the final SVG is obtained:
+Scalable Vector Graphics (SVG) generation is not merely image generation in another format. A high-quality SVG should be visually faithful, semantically aligned, syntactically valid, geometrically coherent, compact, and editable. Following the survey, this repository organizes SVG generation research by how the final SVG is obtained, with hybrid systems listed as cross-family references when multiple mechanisms are essential:
 
 - **Optimization-based methods** optimize vector parameters for each instance through rendering, reconstruction, CLIP, diffusion priors, rewards, or structural constraints.
 - **Generative model-based methods** train forward models that directly generate SVG commands, path tokens, latent variables, or SVG code.
-- **Hybrid methods** combine learned planning, SVG code generation, image diffusion, optimization, repair, or external vectorization.
+- **Hybrid / cross-family methods** combine learned planning, SVG code generation, image diffusion, optimization, repair, or external vectorization.
 
-![Taxonomy placeholder](assets/taxonomy.png)
+![Taxonomy](assets/taxonomy.png)
 
 ## News
 
@@ -58,7 +58,7 @@ For incomplete metadata, `TODO` marks information that should be verified or fil
   - [LLM and MLLM SVG Code Generation](#llm-and-mllm-svg-code-generation)
   - [Reasoning, RL, and Long-SVG Modeling](#reasoning-rl-and-long-svg-modeling)
   - [Scientific Diagrams and Structured Visuals](#scientific-diagrams-and-structured-visuals)
-- [Hybrid Methods](#hybrid-methods)
+- [Hybrid and Cross-Family Methods](#hybrid-and-cross-family-methods)
 - [Datasets](#datasets)
 - [Benchmarks and Evaluation](#benchmarks-and-evaluation)
 - [Related Surveys and SVG Understanding](#related-surveys-and-svg-understanding)
@@ -194,14 +194,15 @@ Generative model-based methods learn a forward mapping into SVG-native spaces, i
 | -- | -- | -- |
 | ![AIED 2025](https://img.shields.io/badge/AIED-2025-34495E) **From Text to Visuals: A Multimodal LLM Framework for Generating Scientific Diagrams** | Math and scientific diagram SVG generation | [![Paper](https://img.shields.io/badge/Paper-DOI-4479FF)](https://doi.org/10.1007/978-3-031-98459-4_24) |
 | ![OpenReview 2025](https://img.shields.io/badge/OpenReview-2025-6C5CE7) **Towards the Generation of Structured Scientific Vector Graphics with Large Language Models** | Structured scientific charts and graphics | [![Paper](https://img.shields.io/badge/Paper-OpenReview-4479FF)](https://openreview.net/forum?id=aWypD2TAaC) |
+| ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-B31B1B?logo=arxiv) **AutoFigure-Edit: Generating Editable Scientific Illustration** | Long-form scientific text to editable SVG illustrations | [![Paper](https://img.shields.io/badge/Paper-arXiv-B31B1B?logo=arxiv)](https://arxiv.org/abs/2603.06674) [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github)](https://github.com/ResearAI/AutoFigure-Edit) [![Website](https://img.shields.io/badge/Website-deepscientist.cc-2ECC71)](https://deepscientist.cc/) |
 
 ↑ [Back to Index](#quick-index) ↑
 
 ---
 
-## Hybrid Methods
+## Hybrid and Cross-Family Methods
 
-Hybrid methods are listed separately when a learned model, planning module, VLM/LLM, diffusion model, optimization loop, repair step, or external vectorizer all play essential roles in obtaining the final SVG.
+Hybrid and cross-family methods are listed separately when a learned model, planning module, VLM/LLM, diffusion model, optimization loop, repair step, or external vectorizer all play essential roles in obtaining the final SVG.
 
 | Paper | Hybrid Components | Links |
 | -- | -- | -- |
@@ -241,7 +242,7 @@ Hybrid methods are listed separately when a learned model, planning module, VLM/
 
 | Benchmark / Paper | Evaluation Focus | Links |
 | -- | -- | -- |
-| ![arXiv 2023](https://img.shields.io/badge/arXiv-2023-B31B1B?logo=arxiv) **Leveraging Large Language Models for Scalable Vector Graphics-Driven Image Understanding** | SVG as LLM-readable visual representation | [![Paper](https://img.shields.io/badge/Paper-arXiv-B31B1B?logo=arxiv)](https://arxiv.org/abs/2306.06094) [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github)](https://github.com/mu-cai/svg-llm) [![Stars](https://img.shields.io/github/stars/mu-cai/svg-llm?style=social)](https://github.com/mu-cai/svg-llm/stargazers) |
+| ![WACV 2025](https://img.shields.io/badge/WACV-2025-4C8EDA) **An Investigation on LLMs' Visual Understanding Ability using SVG for Image-Text Bridging** | SVG as LLM-readable visual representation | [![Paper](https://img.shields.io/badge/Paper-arXiv-B31B1B?logo=arxiv)](https://arxiv.org/abs/2306.06094) [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github)](https://github.com/mu-cai/svg-llm) [![Stars](https://img.shields.io/github/stars/mu-cai/svg-llm?style=social)](https://github.com/mu-cai/svg-llm/stargazers) |
 | ![EMNLP 2024](https://img.shields.io/badge/EMNLP-2024-8E44AD) **VGBench: Evaluating Large Language Models on Vector Graphics Understanding and Generation** | SVG, TikZ, and Graphviz understanding/generation | [![Paper](https://img.shields.io/badge/Paper-ACL-4479FF)](https://aclanthology.org/2024.emnlp-main.213/) [![Project](https://img.shields.io/badge/Project-Page-9B59B6)](https://vgbench.github.io/) |
 | ![VIS 2024](https://img.shields.io/badge/IEEE%20VIS-2024-2C7FB8) **Exploring the Capability of LLMs in Performing Low-Level Visual Analytic Tasks on SVG Data Visualizations** | Low-level analytic tasks over SVG charts | [![Paper](https://img.shields.io/badge/Paper-DOI-4479FF)](https://doi.org/10.1109/VIS55277.2024.00033) [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github)](https://github.com/lebretou/SVG_taxonomy) [![Stars](https://img.shields.io/github/stars/lebretou/SVG_taxonomy?style=social)](https://github.com/lebretou/SVG_taxonomy/stargazers) |
 | ![CVPRW 2024](https://img.shields.io/badge/CVPRW-2024-4C8EDA) **SVGEditBench: A Benchmark Dataset for Quantitative Assessment of LLM's SVG Editing Capabilities** | Programmatic SVG editing evaluation | [![Paper](https://img.shields.io/badge/Paper-arXiv-B31B1B?logo=arxiv)](https://arxiv.org/abs/2404.13710) [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github)](https://github.com/mti-lab/SVGEditBench) [![Stars](https://img.shields.io/github/stars/mti-lab/SVGEditBench?style=social)](https://github.com/mti-lab/SVGEditBench/stargazers) |
@@ -287,8 +288,8 @@ Hybrid methods are listed separately when a learned model, planning module, VLM/
 If this repository or survey is useful, please cite the survey once the official entry is available.
 
 ```bibtex
-@misc{liu2026svggenerationsurvey,
-  title  = {From Image Vectorization to Visual Program Synthesis: A Comprehensive Survey on SVG Generation},
+@misc{liu2026structurededitablesvg,
+  title  = {Towards Structured and Editable SVG Generation: A Comprehensive Survey},
   author = {Liu, Chen and Su, Yixin and Zhang, Rui},
   year   = {2026},
   note   = {TODO: update with arXiv or proceedings metadata}
