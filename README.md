@@ -15,6 +15,8 @@ Scalable Vector Graphics (SVG) generation is not merely image generation in anot
 <!-- full-resource:start -->
 ## Complete Survey Resource
 
+Browse the [public anonymous companion website](https://structured-editable-svg-survey.awakepanda3.chatgpt.site/).
+
 The resource contains the survey's organized results, beyond its bibliography:
 
 - [Definitions, research questions and open challenges](docs/overview.md)
