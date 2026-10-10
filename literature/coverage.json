@@ -21,7 +21,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex"
+        "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -50,7 +53,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex"
+        "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -67,7 +73,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex"
+        "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -85,9 +94,11 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -96,8 +107,8 @@
         "Optimization-based: Optimization Granularity",
         "Optimization-based: Optimization Objectives"
       ],
-      "url": "https://openalex.org/W4299445957",
-      "venue_as_recorded": "HAL (Le Centre pour la Communication Scientifique Directe)"
+      "url": "https://doi.org/10.1145/3130800.3130888",
+      "venue_as_recorded": "ACM Transactions on Graphics"
     },
     {
       "key": "Lopes2019LearnedRepresentationScalable",
@@ -110,6 +121,7 @@
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "table/dataset.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -127,7 +139,10 @@
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
-        "table/dataset.tex"
+        "table/dataset.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [],
       "url": "https://arxiv.org/abs/1901.02199",
@@ -141,11 +156,11 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "table/dataset.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -153,8 +168,8 @@
         "Generative-model-based: Model Backbones",
         "Generative-model-based: SVG Representation and Tokenization"
       ],
-      "url": "https://doi.org/10.48550/arxiv.2007.11301",
-      "venue_as_recorded": "arXiv (Cornell University)"
+      "url": "https://proceedings.neurips.cc/paper/2020/hash/bcf9d6bd14a2095866ce8c950b702341-Abstract.html",
+      "venue_as_recorded": "Advances in Neural Information Processing Systems 33"
     },
     {
       "key": "diffvg",
@@ -164,8 +179,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -185,14 +200,17 @@
         "main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones",
         "Generative-model-based: SVG Representation and Tokenization"
       ],
-      "url": "https://doi.org/10.48550/arxiv.2110.06688",
-      "venue_as_recorded": "arXiv (Cornell University)"
+      "url": "https://doi.org/10.1145/3478513.3480488",
+      "venue_as_recorded": "ACM Transactions on Graphics"
     },
     {
       "key": "im2vec",
@@ -202,8 +220,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -211,8 +231,8 @@
         "Generative-model-based: Model Backbones",
         "Generative-model-based: SVG Representation and Tokenization"
       ],
-      "url": "https://doi.org/10.1109/cvprw53098.2021.00241",
-      "venue_as_recorded": "2021 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)"
+      "url": "https://doi.org/10.1109/cvpr46437.2021.00726",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition"
     },
     {
       "key": "clipasso",
@@ -222,9 +242,11 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -233,8 +255,8 @@
         "Optimization-based: Optimization Objectives",
         "Optimization-based: Optimized Representations"
       ],
-      "url": "https://doi.org/10.48550/arxiv.2202.05822",
-      "venue_as_recorded": "arXiv (Cornell University)"
+      "url": "https://doi.org/10.1145/3528223.3530068",
+      "venue_as_recorded": "ACM Transactions on Graphics"
     },
     {
       "key": "clipdraw",
@@ -244,9 +266,11 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -266,9 +290,13 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Optimization Objectives"
@@ -284,8 +312,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -321,6 +349,7 @@
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -333,34 +362,6 @@
       "venue_as_recorded": "2023 IEEE/CVF International Conference on Computer Vision (ICCV)"
     },
     {
-      "key": "clipdrawx",
-      "title": "CLIPDrawX: Primitive-based Explanations for Text Guided Sketch Synthesis",
-      "year": "2023",
-      "role": "SVG literature",
-      "cited": true,
-      "citation_locations": [
-        "appendix.tex",
-        "figures/application_tree.tex"
-      ],
-      "method_facets": [],
-      "url": "https://arxiv.org/abs/2312.02345",
-      "venue_as_recorded": ""
-    },
-    {
-      "key": "diagrammergpt",
-      "title": "DiagrammerGPT: Generating Open-Domain, Open-Platform Diagrams via LLM Planning",
-      "year": "2023",
-      "role": "SVG literature",
-      "cited": true,
-      "citation_locations": [
-        "appendix.tex",
-        "figures/application_tree.tex"
-      ],
-      "method_facets": [],
-      "url": "https://doi.org/10.48550/arxiv.2310.12128",
-      "venue_as_recorded": "arXiv (Cornell University)"
-    },
-    {
       "key": "diffsketcher",
       "title": "DiffSketcher: Text Guided Vector Sketch Synthesis through Latent Diffusion Models",
       "year": "2023",
@@ -370,7 +371,10 @@
         "main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -391,6 +395,7 @@
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -402,19 +407,6 @@
       "venue_as_recorded": "ACM Transactions on Graphics"
     },
     {
-      "key": "Cai2023LeveragingLargeLanguage",
-      "title": "Leveraging Large Language Models for Scalable Vector Graphics-Driven Image Understanding",
-      "year": "2023",
-      "role": "SVG literature",
-      "cited": true,
-      "citation_locations": [
-        "table/benchmark.tex"
-      ],
-      "method_facets": [],
-      "url": "https://doi.org/10.48550/arxiv.2306.06094",
-      "venue_as_recorded": "arXiv (Cornell University)"
-    },
-    {
       "key": "vectorfusion",
       "title": "VectorFusion: Text-to-SVG by Abstracting Pixel-Based Diffusion Models",
       "year": "2023",
@@ -422,7 +414,9 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -443,6 +437,7 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -463,9 +458,13 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Optimization Granularity",
@@ -482,31 +481,12 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "appendix.tex"
+        "appendix.tex",
+        "table/corpus_audit.tex"
       ],
       "method_facets": [],
       "url": "https://doi.org/10.1109/tvcg.2022.3220575",
       "venue_as_recorded": "IEEE Transactions on Visualization and Computer Graphics"
-    },
-    {
-      "key": "craftsvg",
-      "title": "CraftSVG: Multi-Object Text-to-SVG Synthesis via Layout Guided Diffusion",
-      "year": "2024",
-      "role": "SVG literature",
-      "cited": true,
-      "citation_locations": [
-        "main.tex",
-        "figures/taxonomy_tree.tex",
-        "table/structure_editability.tex",
-        "table/structure_editability_evidence.tex"
-      ],
-      "method_facets": [
-        "Optimization-based: Initialization",
-        "Optimization-based: Optimization Granularity",
-        "Optimization-based: Optimization Objectives"
-      ],
-      "url": "https://arxiv.org/abs/2404.00412",
-      "venue_as_recorded": "CVPR AI Art Gallery"
     },
     {
       "key": "deepicon",
@@ -518,7 +498,10 @@
         "main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: SVG Representation and Tokenization"
@@ -527,13 +510,31 @@
       "venue_as_recorded": "2024 International Conference on Digital Image Computing: Techniques and Applications (DICTA)"
     },
     {
+      "key": "diagrammergpt",
+      "title": "DiagrammerGPT: Generating Open-Domain, Open-Platform Diagrams via LLM Planning",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex",
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [],
+      "url": "https://openreview.net/forum?id=NV8yRJRET1",
+      "venue_as_recorded": "First Conference on Language Modeling"
+    },
+    {
       "key": "Xu2024ExploringCapabilityLLMs",
       "title": "Exploring the Capability of LLMs in Performing Low-Level Visual Analytic Tasks on SVG Data Visualizations",
       "year": "2024",
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
-        "table/benchmark.tex"
+        "table/benchmark.tex",
+        "table/corpus_audit.tex"
       ],
       "method_facets": [],
       "url": "https://doi.org/10.1109/vis55277.2024.00033",
@@ -559,6 +560,7 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -579,10 +581,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -590,8 +592,8 @@
         "Generative-model-based: Model Backbones",
         "Generative-model-based: SVG Representation and Tokenization"
       ],
-      "url": "https://doi.org/10.48550/arxiv.2401.17093",
-      "venue_as_recorded": "arXiv (Cornell University)"
+      "url": "https://proceedings.mlr.press/v235/tang24h.html",
+      "venue_as_recorded": "Proceedings of the 41st International Conference on Machine Learning"
     },
     {
       "key": "supersvg",
@@ -601,7 +603,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex"
+        "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Optimization Granularity"
@@ -618,6 +623,7 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -637,7 +643,8 @@
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
-        "table/benchmark.tex"
+        "table/benchmark.tex",
+        "table/corpus_audit.tex"
       ],
       "method_facets": [],
       "url": "https://doi.org/10.48550/arxiv.2404.13710",
@@ -653,7 +660,10 @@
         "main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones"
@@ -669,7 +679,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex"
+        "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Optimization Granularity",
@@ -689,7 +702,10 @@
         "main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones"
@@ -707,7 +723,10 @@
         "main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones"
@@ -722,7 +741,8 @@
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
-        "table/benchmark.tex"
+        "table/benchmark.tex",
+        "table/corpus_audit.tex"
       ],
       "method_facets": [],
       "url": "https://aclanthology.org/2024.emnlp-main.213/",
@@ -740,14 +760,34 @@
       "venue_as_recorded": "arXiv (Cornell University)"
     },
     {
+      "key": "Cai2023LeveragingLargeLanguage",
+      "title": "An Investigation on LLMs' Visual Understanding Ability Using SVG for Image-Text Bridging",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "table/benchmark.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [],
+      "url": "https://openaccess.thecvf.com/content/WACV2025/papers/Cai_An_Investigation_on_LLMs_Visual_Understanding_Ability_using_SVG_for_WACV_2025_paper.pdf",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision"
+    },
+    {
       "key": "aniclipart",
       "title": "AniClipart: Clipart Animation with Text-to-Video Priors",
       "year": "2025",
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
+        "table/structure_editability_main.tex",
         "appendix.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [],
       "url": "https://doi.org/10.1007/s11263-024-02306-1",
@@ -771,7 +811,10 @@
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
-        "table/benchmark.tex"
+        "table/benchmark.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [],
       "url": "https://arxiv.org/abs/2408.08313",
@@ -787,6 +830,7 @@
         "main.tex",
         "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -798,6 +842,23 @@
       "venue_as_recorded": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
     },
     {
+      "key": "clipdrawx",
+      "title": "CLIPDraw++: Text-to-Sketch Synthesis with Simple Primitives",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex",
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [],
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/CVEU/html/Mathur_CLIPDraw_Text-to-Sketch_Synthesis_with_Simple_Primitives_CVPRW_2025_paper.html",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops"
+    },
+    {
       "key": "decomate",
       "title": "Decomate: Leveraging Generative Models for Co-Creative SVG Animation",
       "year": "2025",
@@ -805,7 +866,10 @@
       "cited": true,
       "citation_locations": [
         "appendix.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [],
       "url": "https://arxiv.org/abs/2511.06297",
@@ -821,6 +885,7 @@
         "main.tex",
         "figures/taxonomy_tree.tex",
         "table/dataset.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -839,7 +904,10 @@
       "cited": true,
       "citation_locations": [
         "appendix.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [],
       "url": "https://doi.org/10.1007/978-3-031-98459-4_24",
@@ -853,8 +921,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -873,8 +941,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -895,6 +963,7 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -913,10 +982,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -935,7 +1004,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "appendix.tex"
+        "appendix.tex",
+        "table/corpus_audit.tex"
       ],
       "method_facets": [],
       "url": "http://arxiv.org/abs/2503.04983v2",
@@ -950,6 +1020,7 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -974,6 +1045,7 @@
         "table/dataset.tex",
         "table/benchmark.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -981,8 +1053,8 @@
         "Generative-model-based: Model Backbones",
         "Generative-model-based: SVG Representation and Tokenization"
       ],
-      "url": "https://doi.org/10.48550/arxiv.2504.06263",
-      "venue_as_recorded": "ArXiv.org"
+      "url": "https://doi.org/10.52202/085713-3791",
+      "venue_as_recorded": "Advances in Neural Information Processing Systems 38"
     },
     {
       "key": "rlrf",
@@ -992,13 +1064,16 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex"
+        "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Training Strategies"
       ],
-      "url": "https://doi.org/10.48550/arxiv.2505.20793",
-      "venue_as_recorded": "ArXiv.org"
+      "url": "https://doi.org/10.52202/085713-2023",
+      "venue_as_recorded": "Advances in Neural Information Processing Systems 38"
     },
     {
       "key": "starvector",
@@ -1014,6 +1089,7 @@
         "table/dataset.tex",
         "table/benchmark.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -1032,7 +1108,10 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones"
@@ -1048,10 +1127,12 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "table/dataset.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -1070,8 +1151,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -1091,7 +1172,8 @@
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
-        "table/benchmark.tex"
+        "table/benchmark.tex",
+        "table/corpus_audit.tex"
       ],
       "method_facets": [],
       "url": "https://doi.org/10.48550/arxiv.2502.19453",
@@ -1105,10 +1187,12 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "table/dataset.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -1125,11 +1209,12 @@
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
-        "table/benchmark.tex"
+        "table/benchmark.tex",
+        "table/corpus_audit.tex"
       ],
       "method_facets": [],
-      "url": "https://arxiv.org/abs/2506.03139",
-      "venue_as_recorded": ""
+      "url": "https://doi.org/10.1145/3746027.3758287",
+      "venue_as_recorded": "Proceedings of the 33rd ACM International Conference on Multimedia"
     },
     {
       "key": "svgthinker",
@@ -1140,6 +1225,7 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -1157,9 +1243,13 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones"
@@ -1174,11 +1264,12 @@
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
-        "table/dataset.tex"
+        "table/dataset.tex",
+        "table/corpus_audit.tex"
       ],
       "method_facets": [],
-      "url": "https://arxiv.org/abs/2508.07766",
-      "venue_as_recorded": ""
+      "url": "https://doi.org/10.1145/3746027.3758269",
+      "venue_as_recorded": "Proceedings of the 33rd ACM International Conference on Multimedia"
     },
     {
       "key": "vectorpainter",
@@ -1188,7 +1279,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex"
+        "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -1206,7 +1300,10 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones"
@@ -1224,6 +1321,7 @@
         "main.tex",
         "figures/taxonomy_tree.tex",
         "table/dataset.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -1236,17 +1334,41 @@
     },
     {
       "key": "autofigure-edit",
-      "title": "AutoFigure-Edit: Generating Editable Scientific Illustration",
+      "title": "AutoFigure-Edit: Generating Editable Scientific Illustrations via Reference-Guided Styling",
       "year": "2026",
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
         "appendix.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [],
-      "url": "https://arxiv.org/abs/2603.06674",
-      "venue_as_recorded": ""
+      "url": "https://aclanthology.org/2026.acl-demo.6/",
+      "venue_as_recorded": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics: System Demonstrations"
+    },
+    {
+      "key": "craftsvg",
+      "title": "CraftSVG: Multi-Object Text-to-SVG Synthesis via Layout Guided Diffusion",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://doi.org/10.1109/wacv61042.2026.00252",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision"
     },
     {
       "key": "duetsvg",
@@ -1258,7 +1380,10 @@
         "main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones"
@@ -1274,7 +1399,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex"
+        "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: SVG Representation and Tokenization",
@@ -1291,10 +1419,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
         "table/dataset.tex",
         "table/benchmark.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -1317,6 +1445,7 @@
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -1335,7 +1464,10 @@
       "cited": true,
       "citation_locations": [
         "appendix.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [],
       "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_LottieGPT_Tokenizing_Vector_Animation_for_Autoregressive_Generation_CVPR_2026_paper.html",
@@ -1349,7 +1481,10 @@
       "cited": true,
       "citation_locations": [
         "appendix.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [],
       "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_OmniLottie_Generating_Vector_Animations_via_Parameterized_Lottie_Tokens_CVPR_2026_paper.html",
@@ -1364,6 +1499,7 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -1380,11 +1516,14 @@
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
-        "table/dataset.tex"
+        "table/dataset.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [],
-      "url": "https://arxiv.org/abs/2603.16189",
-      "venue_as_recorded": ""
+      "url": "https://doi.org/10.1007/978-3-032-37271-0_36",
+      "venue_as_recorded": "Computer Vision -- ECCV 2026"
     },
     {
       "key": "slider",
@@ -1394,7 +1533,10 @@
       "cited": true,
       "citation_locations": [
         "appendix.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [],
       "url": "https://arxiv.org/abs/2511.13478",
@@ -1408,10 +1550,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -1431,7 +1573,10 @@
         "main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones"
@@ -1458,10 +1603,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "table/structure_editability_main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
+        "table/corpus_audit.tex",
         "table/structure_editability.tex",
         "table/structure_editability_evidence.tex"
       ],
@@ -1483,7 +1628,10 @@
         "main.tex",
         "appendix.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones"
@@ -1502,7 +1650,10 @@
         "appendix.tex",
         "figures/taxonomy_tree.tex",
         "table/dataset.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones"
@@ -1518,7 +1669,10 @@
       "cited": true,
       "citation_locations": [
         "appendix.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [],
       "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yun_Vector_Prism_Animating_Vector_Graphics_by_Stratifying_Semantic_Structure_CVPR_2026_paper.html",
@@ -1533,7 +1687,10 @@
       "citation_locations": [
         "appendix.tex",
         "figures/taxonomy_tree.tex",
-        "figures/application_tree.tex"
+        "figures/application_tree.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [],
       "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Gehlaut_VectorArk_Learning_Practical_Image_Vectorization_with_Rounded_Polygon_Representation_CVPR_2026_paper.html",
@@ -1546,7 +1703,10 @@
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
-        "table/benchmark.tex"
+        "table/benchmark.tex",
+        "table/corpus_audit.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [],
       "url": "https://doi.org/10.48550/arxiv.2603.29852",
@@ -1559,7 +1719,8 @@
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
-        "table/benchmark.tex"
+        "table/benchmark.tex",
+        "table/corpus_audit.tex"
       ],
       "method_facets": [],
       "url": "https://doi.org/10.48550/arxiv.2602.21416",
