@@ -12,9 +12,9 @@
 
 This repository accompanies our survey:
 
-> **Towards Structured and Editable SVG Generation: A Comprehensive Survey**<br>
-> Chen Liu, Yixin Su, Rui Zhang<br>
-> Huazhong University of Science and Technology
+> **Towards Structured and Editable SVG Generation: A Survey**<br>
+> Chen Liu, Yixin Su, Haofen Wang, Xiao Wang, Rui Zhang<br>
+> Huazhong University of Science and Technology; Tongji University; Beihang University
 
 Scalable Vector Graphics (SVG) generation is not merely image generation in another format. A high-quality SVG should be visually faithful, semantically aligned, syntactically valid, geometrically coherent, compact, and editable. Following the survey, this repository organizes SVG generation research by how the final SVG is obtained, with hybrid systems listed as cross-family references when multiple mechanisms are essential:
 
@@ -24,8 +24,42 @@ Scalable Vector Graphics (SVG) generation is not merely image generation in anot
 
 ![Taxonomy](assets/taxonomy.png)
 
+*The taxonomy image is an earlier overview. The current method-section mapping is available in the literature inventory below.*
+
+## October 2026 Literature Synchronization
+
+This update synchronizes the companion resource with the current manuscript. It is not a new exhaustive search through October. The declared literature cutoff remains July 26, 2026.
+
+Browse the [complete bibliography and citation map](literature/README.md), including **83 actively cited SVG-literature entries**, **18 supporting references**, and bibliography-only entries. Download the [BibTeX file](literature/bibliography.bib) or the [machine-readable mapping](literature/coverage.json). Counts refer to citation keys, not raw search hits or screened candidates.
+
+The following papers were missing from the earlier companion list. Titles, years, and links are synchronized from the manuscript bibliography; this update does not independently certify every venue assignment.
+
+| Paper | Year | Coverage |
+| --- | --- | --- |
+| [AniClipart: Clipart Animation with Text-to-Video Priors](https://doi.org/10.1007/s11263-024-02306-1) | 2025 | Vector animation |
+| [Decomate: Leveraging Generative Models for Co-Creative SVG Animation](https://arxiv.org/abs/2511.06297) | 2025 | Vector animation |
+| [Vector Prism: Animating Vector Graphics by Stratifying Semantic Structure](https://openaccess.thecvf.com/content/CVPR2026/html/Yun_Vector_Prism_Animating_Vector_Graphics_by_Stratifying_Semantic_Structure_CVPR_2026_paper.html) | 2026 | Vector animation |
+| [OmniLottie: Generating Vector Animations via Parameterized Lottie Tokens](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_OmniLottie_Generating_Vector_Animations_via_Parameterized_Lottie_Tokens_CVPR_2026_paper.html) | 2026 | Vector animation |
+| [LottieGPT: Tokenizing Vector Animation for Autoregressive Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_LottieGPT_Tokenizing_Vector_Animation_for_Autoregressive_Generation_CVPR_2026_paper.html) | 2026 | Vector animation |
+| [VAnim: Rendering-Aware Sparse State Modeling for Structure-Preserving Vector Animation](https://arxiv.org/abs/2605.01517) | 2026 | Vector animation |
+| [LiveSVG: Zero-Shot SVG Animation via Video Generation](https://arxiv.org/abs/2605.30174) | 2026 | Vector animation |
+| [Vector Graphics Generation via Mutually Impulsed Dual-domain Diffusion](https://openaccess.thecvf.com/content/CVPR2024/html/Zhao_Vector_Graphics_Generation_via_Mutually_Impulsed_Dual-domain_Diffusion_CVPR_2024_paper.html) | 2024 | SVG generation and reconstruction |
+| [VectorWeaver: Transformers-Based Diffusion Model for Vector Graphics Generation](https://doi.org/10.5220/0013185100003912) | 2025 | SVG generation and reconstruction |
+| [Style Customization of Text-to-Vector Generation with Image Diffusion Priors](https://research.adobe.com/publication/style-customization-of-text-to-vector-generation-with-image-diffusion-priors/) | 2025 | SVG generation and reconstruction |
+| [SwiftSketch: A Diffusion Model for Image-to-Vector Sketch Generation](https://doi.org/10.1145/3721238.3730612) | 2025 | SVG generation and reconstruction |
+| [LayerTracer: Cognitive-Aligned Layered SVG Synthesis via Diffusion Transformer](https://openaccess.thecvf.com/content/ICCV2025/html/Song_LayerTracer_Cognitive-Aligned_Layered_SVG_Synthesis_via_Diffusion_Transformer_ICCV_2025_paper.html) | 2025 | SVG generation and reconstruction |
+| [DuetSVG: Unified Multimodal SVG Generation with Internal Visual Guidance](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_DuetSVG_Unified_Multimodal_SVG_Generation_with_Internal_Visual_Guidance_CVPR_2026_paper.html) | 2026 | SVG generation and reconstruction |
+| [VectorArk: Learning Practical Image Vectorization with Rounded Polygon Representation](https://openaccess.thecvf.com/content/CVPR2026/html/Gehlaut_VectorArk_Learning_Practical_Image_Vectorization_with_Rounded_Polygon_Representation_CVPR_2026_paper.html) | 2026 | SVG generation and reconstruction |
+| [VecGlypher: Unified Vector Glyph Generation with Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_VecGlypher_Unified_Vector_Glyph_Generation_with_Language_Models_CVPR_2026_paper.html) | 2026 | Fonts and glyphs |
+| [SemLayer: Semantic-aware Generative Segmentation and Layer Construction for Abstract Icons](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SemLayer_Semantic-aware_Generative_Segmentation_and_Layer_Construction_for_Abstract_Icons_CVPR_2026_paper.html) | 2026 | SVG generation and reconstruction |
+| [Stroke Modeling Enables Vectorized Character Generation with Large Vectorized Glyph Model](https://openaccess.thecvf.com/content/WACV2026/html/Zhang_Stroke_Modeling_Enables_Vectorized_Character_Generation_with_Large_Vectorized_Glyph_WACV_2026_paper.html) | 2026 | Fonts and glyphs |
+| [Vector Calligrapher: Generating Scalable Vector Graphics via Structured Linguistic Supervision](https://aclanthology.org/2026.acl-long.511/) | 2026 | Fonts and glyphs |
+
+The scientific-diagram entry *From Text to Visuals* has been corrected against its published AIED chapter. The unverified anonymous SSVG-Bench reference has been removed from this manuscript-linked resource.
+
 ## News
 
+- 2026-10-10: Synchronized 18 additional papers, corrected the math-diagram reference, and added a downloadable bibliography and citation map.
 - 2026-05: Initial version of **Awesome-SVG-Generation**.
 - TODO: Add arXiv / proceedings links for the survey when available.
 
@@ -47,6 +81,8 @@ For incomplete metadata, `TODO` marks information that should be verified or fil
 
 ## Quick Index
 
+- [October Literature Update](#october-2026-literature-synchronization)
+- [Complete Bibliography and Citation Map](literature/README.md)
 - [Optimization-Based Methods](#optimization-based-methods)
   - [Classical and Smooth Vectorization](#classical-and-smooth-vectorization)
   - [Differentiable Rendering and Layer-Wise Vectorization](#differentiable-rendering-and-layer-wise-vectorization)
@@ -192,8 +228,7 @@ Generative model-based methods learn a forward mapping into SVG-native spaces, i
 
 | Paper | Type | Links |
 | -- | -- | -- |
-| ![AIED 2025](https://img.shields.io/badge/AIED-2025-34495E) **From Text to Visuals: A Multimodal LLM Framework for Generating Scientific Diagrams** | Math and scientific diagram SVG generation | [![Paper](https://img.shields.io/badge/Paper-DOI-4479FF)](https://doi.org/10.1007/978-3-031-98459-4_24) |
-| ![OpenReview 2025](https://img.shields.io/badge/OpenReview-2025-6C5CE7) **Towards the Generation of Structured Scientific Vector Graphics with Large Language Models** | Structured scientific charts and graphics | [![Paper](https://img.shields.io/badge/Paper-OpenReview-4479FF)](https://openreview.net/forum?id=aWypD2TAaC) |
+| ![AIED 2025](https://img.shields.io/badge/AIED-2025-34495E) **From Text to Visuals: Using LLMs to Generate Math Diagrams with Vector Graphics** | Math and scientific diagram SVG generation | [![Paper](https://img.shields.io/badge/Paper-DOI-4479FF)](https://doi.org/10.1007/978-3-031-98459-4_24) |
 | ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-B31B1B?logo=arxiv) **AutoFigure-Edit: Generating Editable Scientific Illustration** | Long-form scientific text to editable SVG illustrations | [![Paper](https://img.shields.io/badge/Paper-arXiv-B31B1B?logo=arxiv)](https://arxiv.org/abs/2603.06674) [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github)](https://github.com/ResearAI/AutoFigure-Edit) [![Website](https://img.shields.io/badge/Website-deepscientist.cc-2ECC71)](https://deepscientist.cc/) |
 
 ↑ [Back to Index](#quick-index) ↑
@@ -289,8 +324,8 @@ If this repository or survey is useful, please cite the survey once the official
 
 ```bibtex
 @misc{liu2026structurededitablesvg,
-  title  = {Towards Structured and Editable SVG Generation: A Comprehensive Survey},
-  author = {Liu, Chen and Su, Yixin and Zhang, Rui},
+  title  = {Towards Structured and Editable SVG Generation: A Survey},
+  author = {Liu, Chen and Su, Yixin and Wang, Haofen and Wang, Xiao and Zhang, Rui},
   year   = {2026},
   note   = {TODO: update with arXiv or proceedings metadata}
 }
