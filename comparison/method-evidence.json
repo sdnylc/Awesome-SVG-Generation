@@ -1,0 +1,1670 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-10-10",
+  "declared_search_cutoff": "2026-07-26",
+  "scope": "All 31 entries of the previous method matrix, plus SGLIVE, NeuralSVG, LayerTracer and SemLayer. This 35-method audited comparison is a purposive subset of the survey corpus, not all cited works or all taxonomy entries.",
+  "selection": "The main text selects 15 methods to span differentiable optimization, layered reconstruction, semantic separation, neural path hierarchies, token compression, native code, instruction editing, animation and hybrid pipelines; this is not a leaderboard.",
+  "source_policy": "Original paper full texts checked for the five coded aspects; section/figure identifiers refer to the linked version as accessed. Evidence is a reading audit, not rerun experiments or independently validated source-code behavior. Source text hashes identify local extraction snapshots; copyrighted source dumps are not redistributed.",
+  "codes": {
+    "M": "Reported representation or mechanism",
+    "D": "Concrete qualitative output/operation demonstration",
+    "Q": "Relevant quantitative evaluation in the original paper; not comparable across protocols",
+    "NR": "Not established for this aspect in the inspected work, not evidence of inability"
+  },
+  "columns": {
+    "semantic_units": "Meaningful correspondence of output units to objects, parts, foreground/background, or recognized geometry/text. Internal attention, reasoning and tokens alone do not qualify.",
+    "organization": "How output units are separated and related: paths, explicit layers, groups, persistent IDs or reusable components. Generic path order is not semantic hierarchy.",
+    "compactness": "Control or measurement of exported paths, control points, layers, code size, or sparse animation updates. Preprocessing and budgets are identified as such. Internal token compression alone is NR.",
+    "edit_operations": "Concrete modification of an existing SVG or extracted SVG component: G geometry, S style, O object addition/deletion/replacement/recomposition, A animation. Prompt-only regeneration is excluded.",
+    "non_target_preservation": "Evidence that an edit protects untargeted source or visual content. Fixed source is distinguished from rendered-pixel invariance; complete-image fidelity scores alone do not qualify."
+  },
+  "input_codes": "I raster image; T text; S SVG; A audio; V video; class glyph label. Slash denotes alternatives, plus denotes combined inputs. This is a task summary, not an exhaustive interface specification.",
+  "temporal_rule": "A row is positive when it establishes semantic source units, explicit layers/groups/identifiers (beyond generic path order), or an existing-SVG edit. Compactness alone does not qualify. Counts are restricted to these audited methods; years use the manuscript bibliography.",
+  "methods": [
+    {
+      "id": "E01",
+      "slug": "diffvg",
+      "citation_key": "diffvg",
+      "method": "DiffVG",
+      "title": "Differentiable vector graphics rasterization for editing and learning",
+      "year": "2020",
+      "family": "Optimization",
+      "input": "I/S",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://people.csail.mit.edu/tzumao/diffvg/diffvg.pdf",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "3aec15b4aab2be60bb7021a8a28467b9258782528914c6a2c005b99eddfc7c27",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 6.3",
+          "evidence": "Optimized paths need not correspond to semantic objects."
+        },
+        "organization": {
+          "label": "Paths",
+          "evidence_type": "",
+          "locator": "Secs. 3, 6.3",
+          "evidence": "Differentiable rasterization operates on supplied vector primitives; generation does not impose semantic grouping."
+        },
+        "compactness": {
+          "label": "Budget",
+          "evidence_type": "M",
+          "locator": "Sec. 6.3",
+          "evidence": "Raster fitting uses a chosen number of curves; this is budget control, not a learned minimal representation."
+        },
+        "edit_operations": {
+          "label": "G,S",
+          "evidence_type": "D",
+          "locator": "Sec. 6.2; Fig. 11",
+          "evidence": "Brush-driven opacity and geometry edits are demonstrated on existing vector graphics."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 6.2",
+          "evidence": "Geometry regularizers and preserved topology do not establish unchanged non-target source elements or pixels."
+        }
+      }
+    },
+    {
+      "id": "E02",
+      "slug": "photo2clipart",
+      "citation_key": "photo2clipart",
+      "method": "Photo2ClipArt",
+      "title": "Photo2ClipArt: Image Abstraction and Vectorization Using Layered Linear Gradients",
+      "year": "2017",
+      "family": "Optimization",
+      "input": "I",
+      "main_table": false,
+      "documented_structure_or_edit": true,
+      "source_url": "https://www-sop.inria.fr/reves/Basilic/2017/FLB17/photo2clipart.pdf",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "b5bf04aef4be32bcddb8328b6fe725ac5453edc3d9859e77936be086c9165c12",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Method; Fig. 1",
+          "evidence": "Regions and gradient layers are not explicitly labeled object or part units."
+        },
+        "organization": {
+          "label": "Layers",
+          "evidence_type": "M",
+          "locator": "Layer decomposition; Fig. 1",
+          "evidence": "The representation decomposes appearance into ordered gradient-filled layers."
+        },
+        "compactness": {
+          "label": "Layer penalty",
+          "evidence_type": "M",
+          "locator": "Energy formulation: simplicity term",
+          "evidence": "The simplicity term penalizes unnecessary layers, including excessive semitransparent decomposition."
+        },
+        "edit_operations": {
+          "label": "S,O",
+          "evidence_type": "D",
+          "locator": "Fig. 1",
+          "evidence": "The result is recolored and ladybug dots are replaced with stars."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Fig. 1",
+          "evidence": "Editing examples do not provide an explicit non-target constraint or a dedicated preservation measurement."
+        }
+      }
+    },
+    {
+      "id": "E03",
+      "slug": "live",
+      "citation_key": "live",
+      "method": "LIVE",
+      "title": "Towards Layer-wise Image Vectorization",
+      "year": "2022",
+      "family": "Optimization",
+      "input": "I",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2206.04655v1",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "b92080735d65dfba13775f05f80e758f455359b0fc700fcbfe79985d83c82df3",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 3.2, 4.2",
+          "evidence": "Connected-component initialization and layer topology do not by themselves identify semantic objects."
+        },
+        "organization": {
+          "label": "Layers",
+          "evidence_type": "M",
+          "locator": "Secs. 3.1, 3.3, 4.2",
+          "evidence": "Progressive fitting and the crossing loss support layered paths."
+        },
+        "compactness": {
+          "label": "Budget",
+          "evidence_type": "M",
+          "locator": "Secs. 3.1, 4.1",
+          "evidence": "Paths are progressively added under a selected budget; visual quality is compared across budgets."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 4.2-4.3",
+          "evidence": "Layer visualizations and interpolation do not establish a localized edit to an existing SVG."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "No edit-specific non-target preservation test is established."
+        }
+      }
+    },
+    {
+      "id": "E04",
+      "slug": "depth",
+      "citation_key": "Law2025ImageVectorizationDepth",
+      "method": "Depth-aware vectorization",
+      "title": "Image Vectorization with Depth: Convexified Shape Layers with Depth Ordering",
+      "year": "2025",
+      "family": "Optimization",
+      "input": "I",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2409.06648v1",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "4da5f6865a4a2ffd4e6d8e20e5dafe2f0ca37a52c1f5d5f7f06ffecc0e551425",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 6.5",
+          "evidence": "Automatic semantic grouping is not established; the paper discusses the need for additional prior knowledge."
+        },
+        "organization": {
+          "label": "Completed layers",
+          "evidence_type": "M",
+          "locator": "Secs. 2.1-2.4",
+          "evidence": "A depth graph and occlusion-aware shape completion organize colored regions into layers."
+        },
+        "compactness": {
+          "label": "Curve fitting",
+          "evidence_type": "M",
+          "locator": "Sec. 2.4",
+          "evidence": "Boundary curves are fitted to the reconstructed shapes; this controls geometric representation, not semantic complexity."
+        },
+        "edit_operations": {
+          "label": "G,O",
+          "evidence_type": "D",
+          "locator": "Sec. 6.2; Figs. 12-13",
+          "evidence": "Deletion, insertion, translation and rotation are illustrated on reconstructed layers."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 6.2",
+          "evidence": "Occluded geometry improves exposed regions after manipulation, but does not constitute a non-target preservation score."
+        }
+      }
+    },
+    {
+      "id": "E05",
+      "slug": "semantic",
+      "citation_key": "Wang2025LayeredImageVectorization",
+      "method": "Semantic Simplification",
+      "title": "Layered Image Vectorization via Semantic Simplification",
+      "year": "2025",
+      "family": "Optimization",
+      "input": "I",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2406.05404v2",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "a060dfd3e0078afe94965cdf4146e9b09376f079c095ea4b8dec81002d21f763",
+      "cells": {
+        "semantic_units": {
+          "label": "Objects",
+          "evidence_type": "MQ",
+          "locator": "Secs. 5.1, 7.2; Table 1",
+          "evidence": "Macro-layer semantic masks associate primitives with objects; VeC measures path containment within those masks."
+        },
+        "organization": {
+          "label": "Layers",
+          "evidence_type": "M",
+          "locator": "Secs. 5.1-5.2",
+          "evidence": "Structure construction precedes visual refinement of the layered representation."
+        },
+        "compactness": {
+          "label": "Budget",
+          "evidence_type": "M",
+          "locator": "Sec. 7.2; Figs. 11-12",
+          "evidence": "Comparisons use specified path budgets. VeC is a containment metric, not a file-size or path-count metric."
+        },
+        "edit_operations": {
+          "label": "S",
+          "evidence_type": "D",
+          "locator": "Sec. 7.2; Fig. 13",
+          "evidence": "Selected upper-layer primitives are recolored while retaining shading and texture."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 7.2",
+          "evidence": "The recoloring example does not separately score non-target content."
+        }
+      }
+    },
+    {
+      "id": "E06",
+      "slug": "sglive",
+      "citation_key": "sglive",
+      "method": "SGLIVE",
+      "title": "Segmentation-Guided Layer-Wise Image Vectorization with Gradient Fills",
+      "year": "2024",
+      "family": "Optimization",
+      "input": "I",
+      "main_table": false,
+      "documented_structure_or_edit": true,
+      "source_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/01546.pdf",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "cbed628c6d263e215c91e877fd2ceb0261a98adda293dfe6008ea4b8ffb32727",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 3.2-3.3",
+          "evidence": "Gradient-aware regions support initialization without semantic object labels."
+        },
+        "organization": {
+          "label": "Gradient layers",
+          "evidence_type": "M",
+          "locator": "Secs. 3.1-3.4",
+          "evidence": "The method progressively adds radial-gradient-filled paths to form a layered representation."
+        },
+        "compactness": {
+          "label": "Budget",
+          "evidence_type": "M",
+          "locator": "Secs. 3.1, 4",
+          "evidence": "The schedule controls added path counts; gradients reduce the need for many flat-color paths."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "The experiments concern vectorization rather than downstream edits to an existing SVG."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "No edit-specific non-target preservation test is established."
+        }
+      }
+    },
+    {
+      "id": "E07",
+      "slug": "layerpeeler",
+      "citation_key": "layerpeeler",
+      "method": "LayerPeeler",
+      "title": "LayerPeeler: Autoregressive Peeling for Layer-wise Image Vectorization",
+      "year": "2025",
+      "family": "Optimization",
+      "input": "I",
+      "main_table": false,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2505.23740v3",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "d361bfc05fb5e8307038e1a9a200013f7cb6dac47e2b93a0dc664a3101d97d92",
+      "cells": {
+        "semantic_units": {
+          "label": "Objects",
+          "evidence_type": "M",
+          "locator": "Secs. 3.1-3.3",
+          "evidence": "A VLM-derived instance and occlusion graph guides decomposition and per-layer vectorization."
+        },
+        "organization": {
+          "label": "Completed layers",
+          "evidence_type": "M",
+          "locator": "Secs. 3.2-3.3",
+          "evidence": "Raster peeling reconstructs occluded content before layers are converted to vector paths."
+        },
+        "compactness": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 3-4",
+          "evidence": "Layer extraction is not by itself a source compactness constraint."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 3.2, 4",
+          "evidence": "Removing objects during intermediate raster peeling is not a demonstrated edit to the final SVG."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "Final-SVG edit preservation is not separately established."
+        }
+      }
+    },
+    {
+      "id": "E08",
+      "slug": "clipdraw",
+      "citation_key": "clipdraw",
+      "method": "CLIPDraw",
+      "title": "CLIPDraw: Exploring Text-To-Drawing Synthesis Through Language-Image Encoders",
+      "year": "2022",
+      "family": "Optimization",
+      "input": "T",
+      "main_table": false,
+      "documented_structure_or_edit": false,
+      "source_url": "https://arxiv.org/html/2106.14843v1",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "b384aaf090593a699ae7fd2a5917834177f2744f18d3cf71c38066c9eb2967a6",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3",
+          "evidence": "Global CLIP alignment does not create identified semantic source units."
+        },
+        "organization": {
+          "label": "Strokes",
+          "evidence_type": "",
+          "locator": "Sec. 3",
+          "evidence": "The representation is a collection of optimized strokes."
+        },
+        "compactness": {
+          "label": "Budget",
+          "evidence_type": "M",
+          "locator": "Secs. 3, 4.4",
+          "evidence": "The number of strokes is a user-set abstraction parameter."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4.6",
+          "evidence": "Negative-prompt refinement optimizes the drawing globally; it does not establish a localized SVG operation."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "Non-target preservation under local edits is not tested."
+        }
+      }
+    },
+    {
+      "id": "E09",
+      "slug": "clipasso",
+      "citation_key": "clipasso",
+      "method": "CLIPasso",
+      "title": "CLIPasso: Semantically-Aware Object Sketching",
+      "year": "2022",
+      "family": "Optimization",
+      "input": "I",
+      "main_table": false,
+      "documented_structure_or_edit": false,
+      "source_url": "https://arxiv.org/html/2202.05822v2",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "e5b3e612b12617ac4485c847da683c31af112b7a1262e2c0d970700ace0275c2",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3",
+          "evidence": "Semantic perceptual losses do not imply object-level source grouping."
+        },
+        "organization": {
+          "label": "Strokes",
+          "evidence_type": "",
+          "locator": "Sec. 3",
+          "evidence": "The output is a set of Bezier strokes."
+        },
+        "compactness": {
+          "label": "Budget",
+          "evidence_type": "M",
+          "locator": "Secs. 3-4",
+          "evidence": "A specified stroke count controls sketch abstraction."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "The paper evaluates sketch generation and abstraction, not edits to an existing SVG."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "No non-target edit-preservation test is established."
+        }
+      }
+    },
+    {
+      "id": "E10",
+      "slug": "clipascene",
+      "citation_key": "clipascene",
+      "method": "CLIPascene",
+      "title": "CLIPascene: Scene Sketching with Different Types and Levels of Abstraction",
+      "year": "2023",
+      "family": "Optimization",
+      "input": "I",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2211.17256v2",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "7fb447e5c5db3ddae04028f3a8fce6c597cba9214a22525850efe18d272c9681",
+      "cells": {
+        "semantic_units": {
+          "label": "FG/BG",
+          "evidence_type": "M",
+          "locator": "Sec. 3.4",
+          "evidence": "Foreground and background are separated and sketched independently."
+        },
+        "organization": {
+          "label": "Separate sets",
+          "evidence_type": "M",
+          "locator": "Sec. 3.4",
+          "evidence": "Foreground and background stroke sets are recombined after separate processing."
+        },
+        "compactness": {
+          "label": "Suppression",
+          "evidence_type": "M",
+          "locator": "Sec. 3.3",
+          "evidence": "Learned stroke selection suppresses strokes to control sketch simplicity."
+        },
+        "edit_operations": {
+          "label": "S",
+          "evidence_type": "D",
+          "locator": "Fig. 11",
+          "evidence": "Stroke styles and abstraction levels are modified for foreground/background sketch content."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Fig. 11",
+          "evidence": "The examples do not provide a dedicated non-target preservation evaluation."
+        }
+      }
+    },
+    {
+      "id": "E11",
+      "slug": "vectorfusion",
+      "citation_key": "vectorfusion",
+      "method": "VectorFusion",
+      "title": "VectorFusion: Text-to-SVG by Abstracting Pixel-Based Diffusion Models",
+      "year": "2023",
+      "family": "Optimization",
+      "input": "T",
+      "main_table": false,
+      "documented_structure_or_edit": false,
+      "source_url": "https://arxiv.org/html/2211.11319v1",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "22b1ee031df905092a19ace5bfbd9548b72fb8dc83d48d3e6edd19317b879eb7",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "Diffusion-guided paths are not explicitly assigned to objects."
+        },
+        "organization": {
+          "label": "Paths",
+          "evidence_type": "",
+          "locator": "Secs. 4.1-4.3",
+          "evidence": "The optimized output consists of vector paths."
+        },
+        "compactness": {
+          "label": "Budget",
+          "evidence_type": "M",
+          "locator": "Sec. 4.3",
+          "evidence": "Low-opacity paths are reinitialized within the configured path budget, rather than compressed away."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Fig. 8",
+          "evidence": "Showing selectable paths in an editor is not a demonstrated before/after localized edit."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 5",
+          "evidence": "No edit-specific preservation protocol is established."
+        }
+      }
+    },
+    {
+      "id": "E12",
+      "slug": "svgdreamer",
+      "citation_key": "svgdreamer",
+      "method": "SVGDreamer",
+      "title": "SVGDreamer: Text Guided SVG Generation with Diffusion Model",
+      "year": "2024",
+      "family": "Optimization",
+      "input": "T",
+      "main_table": false,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2312.16476v7",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "7215574da7572464accc1403308a7c1cf9247e1f44581df2e0e09ceca8c05483",
+      "cells": {
+        "semantic_units": {
+          "label": "Objects",
+          "evidence_type": "M",
+          "locator": "Sec. 3.1; Sec. 4.3.1",
+          "evidence": "SIVE assigns paths to attention-derived foreground, background and object regions."
+        },
+        "organization": {
+          "label": "Path sets",
+          "evidence_type": "M",
+          "locator": "Sec. 3.1",
+          "evidence": "Semantic region masks separate optimized path sets."
+        },
+        "compactness": {
+          "label": "Budget",
+          "evidence_type": "M",
+          "locator": "Implementation details",
+          "evidence": "Vectorization uses configured path numbers; semantic separation is not a compactness metric."
+        },
+        "edit_operations": {
+          "label": "O",
+          "evidence_type": "D",
+          "locator": "Sec. 4.4; Fig. 4",
+          "evidence": "Generated vector elements are recombined for poster composition; this is asset recomposition, not instruction editing."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4.4",
+          "evidence": "The composition example does not establish preservation under a localized edit to one existing scene."
+        }
+      }
+    },
+    {
+      "id": "E13",
+      "slug": "svgdreamerpp",
+      "citation_key": "svgdreamerpp",
+      "method": "SVGDreamer++",
+      "title": "SVGDreamer++: Advancing Editability and Diversity in Text-Guided SVG Generation",
+      "year": "2025",
+      "family": "Optimization",
+      "input": "T",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2411.17832v2",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "74144b80d2f1ea26c2a7aab3b70da0f4206be9e09977c18daf1d441749e34a56",
+      "cells": {
+        "semantic_units": {
+          "label": "Objects/parts",
+          "evidence_type": "M",
+          "locator": "Sec. IV-A; Fig. 10",
+          "evidence": "HIVE uses object and part masks to reduce cross-object path coupling."
+        },
+        "organization": {
+          "label": "Path sets",
+          "evidence_type": "M",
+          "locator": "Sec. IV-A",
+          "evidence": "Paths are aggregated by mask-aligned semantic units."
+        },
+        "compactness": {
+          "label": "Pruning",
+          "evidence_type": "M",
+          "locator": "Sec. IV-B",
+          "evidence": "Adaptive control prunes low-opacity paths and also splits/clones paths; it does not monotonically minimize size."
+        },
+        "edit_operations": {
+          "label": "S,O",
+          "evidence_type": "D",
+          "locator": "Sec. VI-A3; Fig. 9",
+          "evidence": "Examples recolor clothing, replace weapons and recompose foreground objects with backgrounds."
+        },
+        "non_target_preservation": {
+          "label": "Recomposition",
+          "evidence_type": "D",
+          "locator": "Sec. VI-A3; Fig. 9",
+          "evidence": "Edited foreground objects are returned to existing backgrounds; this is qualitative evidence, without an isolated preservation score."
+        }
+      }
+    },
+    {
+      "id": "E14",
+      "slug": "craftsvg",
+      "citation_key": "craftsvg",
+      "method": "CraftSVG",
+      "title": "CraftSVG: Multi-Object Text-to-SVG Synthesis via Layout Guided Diffusion",
+      "year": "2024",
+      "family": "Optimization",
+      "input": "T",
+      "main_table": false,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2404.00412v3",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "998ddaff5efb5a0a2be4c5318da249665f6cb5a87215845afd7e6aa84ddb4e19",
+      "cells": {
+        "semantic_units": {
+          "label": "FG/BG",
+          "evidence_type": "M",
+          "locator": "Sec. 3.4",
+          "evidence": "Separate foreground and background stroke abstractions are constructed; instance-level boxes are intermediate guidance."
+        },
+        "organization": {
+          "label": "Separate sets",
+          "evidence_type": "M",
+          "locator": "Sec. 3.4",
+          "evidence": "Foreground and background abstractions are combined before final SVG refinement; exported nested groups are not established."
+        },
+        "compactness": {
+          "label": "Suppression",
+          "evidence_type": "M",
+          "locator": "Sec. 3.4",
+          "evidence": "Low-probability background strokes are hidden by reducing their widths; physical deletion from code is not established."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "Generation at different budgets does not demonstrate a localized edit of an existing SVG."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "No edit-specific preservation test is established."
+        }
+      }
+    },
+    {
+      "id": "E15",
+      "slug": "vectortalker",
+      "citation_key": "vectortalker",
+      "method": "VectorTalker",
+      "title": "VectorTalker: SVG Talking Face Generation with Progressive Vectorisation",
+      "year": "2023",
+      "family": "Optimization",
+      "input": "I+A",
+      "main_table": false,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2312.11568v1",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "730e14796bf57d74ff63568bb45ff974541fae7e4de4d778a08b1ce1130952a8",
+      "cells": {
+        "semantic_units": {
+          "label": "Facial regions",
+          "evidence_type": "M",
+          "locator": "Sec. 3.1",
+          "evidence": "Foreground and local semantic regions guide facial vectorization."
+        },
+        "organization": {
+          "label": "Layers",
+          "evidence_type": "M",
+          "locator": "Sec. 3.1",
+          "evidence": "Vector regions are merged in back-to-front order."
+        },
+        "compactness": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3",
+          "evidence": "The animation parameterization does not itself establish compact output code."
+        },
+        "edit_operations": {
+          "label": "G,A",
+          "evidence_type": "D",
+          "locator": "Sec. 3.2; Fig. 4",
+          "evidence": "Audio-driven facial animation deforms curves through a triangle-based affine parameterization."
+        },
+        "non_target_preservation": {
+          "label": "Local support",
+          "evidence_type": "M",
+          "locator": "Sec. 3.2; Fig. 4",
+          "evidence": "Changing one control location affects curves in its specified triangle; this is local geometric support, not a rendered-pixel guarantee."
+        }
+      }
+    },
+    {
+      "id": "E16",
+      "slug": "livesvg",
+      "citation_key": "livesvg",
+      "method": "LiveSVG",
+      "title": "LiveSVG: Zero-Shot SVG Animation via Video Generation",
+      "year": "2026",
+      "family": "Optimization",
+      "input": "S+T",
+      "main_table": false,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2605.30174v1",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "3b5313330e9e25cb302655a473f3a29fb48fafd6d338b56ef2e8615673286202",
+      "cells": {
+        "semantic_units": {
+          "label": "Motion objects",
+          "evidence_type": "M",
+          "locator": "Sec. 3.2.1",
+          "evidence": "An LLM assigns existing elements to semantic motion groups."
+        },
+        "organization": {
+          "label": "SVG groups",
+          "evidence_type": "M",
+          "locator": "Sec. 3.2.1",
+          "evidence": "The input SVG is rewritten with flat group tags and consistent layer ordering."
+        },
+        "compactness": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 3.2, 3.4",
+          "evidence": "Retaining source paths and adding animation is not a size-minimization objective."
+        },
+        "edit_operations": {
+          "label": "G,A",
+          "evidence_type": "D",
+          "locator": "Secs. 3.4, 4",
+          "evidence": "Group homographies and path offsets produce animation from an existing SVG."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "Appearance consistency metrics do not separately evaluate unrelated non-target content."
+        }
+      }
+    },
+    {
+      "id": "E17",
+      "slug": "neuralsvg",
+      "citation_key": "neuralsvg",
+      "method": "NeuralSVG",
+      "title": "NeuralSVG: An Implicit Representation for Text-to-Vector Generation",
+      "year": "2025",
+      "family": "Optimization",
+      "input": "T",
+      "main_table": false,
+      "documented_structure_or_edit": false,
+      "source_url": "https://arxiv.org/html/2501.03992v1",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "7f24eba997aeaf4ac322dcd9255dbd2364e54b01d95a127cb8e3c75f9c88c0ce",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4.3",
+          "evidence": "Coarse-to-fine shape importance does not explicitly identify object or part units."
+        },
+        "organization": {
+          "label": "Ordered shapes",
+          "evidence_type": "M",
+          "locator": "Sec. 4.3",
+          "evidence": "Shape dropout induces an ordered, truncatable representation; this is not a semantic layer hierarchy."
+        },
+        "compactness": {
+          "label": "Truncation",
+          "evidence_type": "M",
+          "locator": "Sec. 4.3; Figs. 15-16",
+          "evidence": "A learned representation can be rendered using fewer shapes."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 4.4, 5.4",
+          "evidence": "Palette, background and aspect conditioning generate variants rather than establishing local edits to fixed SVG source."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 5",
+          "evidence": "No edit-specific non-target preservation test is established."
+        }
+      }
+    },
+    {
+      "id": "E18",
+      "slug": "svgvae",
+      "citation_key": "Lopes2019LearnedRepresentationScalable",
+      "method": "SVG-VAE",
+      "title": "A Learned Representation for Scalable Vector Graphics",
+      "year": "2019",
+      "family": "Generative",
+      "input": "I/class",
+      "main_table": false,
+      "documented_structure_or_edit": false,
+      "source_url": "https://arxiv.org/html/1904.02632v1",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "0df23fc9c5169c817ac8528253f4ae76348d8b0e4af38d1609bea236afb1a103",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 3.1-3.2",
+          "evidence": "Glyph identity and global style conditioning do not identify editable subparts."
+        },
+        "organization": {
+          "label": "Commands",
+          "evidence_type": "",
+          "locator": "Secs. 3.1-3.2",
+          "evidence": "An image-derived font-style latent and class label condition an SVG command decoder."
+        },
+        "compactness": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3.1",
+          "evidence": "Filtering training examples to fewer than 50 commands is not an output simplification mechanism."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 4.2-4.3",
+          "evidence": "Style propagation and latent analogies generate whole glyphs rather than localized changes to fixed SVG source."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "Non-target content within an edited glyph is not separately evaluated."
+        }
+      }
+    },
+    {
+      "id": "E19",
+      "slug": "im2vec",
+      "citation_key": "im2vec",
+      "method": "Im2Vec",
+      "title": "Im2Vec: Synthesizing Vector Graphics without Vector Supervision",
+      "year": "2021",
+      "family": "Generative",
+      "input": "I",
+      "main_table": false,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2102.02798v3",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "0a2ecbd8c6c2a4303b849e0d1f72bd4836a7cf338d5c891ebe3af5ccaa0e2b00",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3.1.3",
+          "evidence": "Decoded paths are not guaranteed to align with semantic parts."
+        },
+        "organization": {
+          "label": "Depth layers",
+          "evidence_type": "M",
+          "locator": "Sec. 3.1.3",
+          "evidence": "An RNN predicts paths with scalar depths for back-to-front compositing."
+        },
+        "compactness": {
+          "label": "Adaptive points",
+          "evidence_type": "M",
+          "locator": "Sec. 3.2",
+          "evidence": "The decoder predicts the number of control points required for each path."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 3.4, 4",
+          "evidence": "Interpolation and shape correspondences do not establish a localized edit task."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "No edit-specific preservation test is established."
+        }
+      }
+    },
+    {
+      "id": "E20",
+      "slug": "deepsvg",
+      "citation_key": "deepsvg",
+      "method": "DeepSVG",
+      "title": "DeepSVG: A Hierarchical Generative Network for Vector Graphics Animation",
+      "year": "2020",
+      "family": "Generative",
+      "input": "S/class",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2007.11301v3",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "e41be188af77f4e9852682ccfb73eee5a6b7f3e39b34296ef4ae9084446e0efc",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3.3",
+          "evidence": "The path/command hierarchy is neural architecture, not explicit semantic object grouping in the exported SVG."
+        },
+        "organization": {
+          "label": "Paths",
+          "evidence_type": "",
+          "locator": "Sec. 3.3",
+          "evidence": "Paths are decoded independently within the two-level model; nested SVG groups are not established."
+        },
+        "compactness": {
+          "label": "Preprocessing",
+          "evidence_type": "M",
+          "locator": "Sec. 3.1",
+          "evidence": "Path simplification is applied during dataset preparation, not guaranteed by a downstream edit."
+        },
+        "edit_operations": {
+          "label": "G,A",
+          "evidence_type": "D",
+          "locator": "Secs. 4.2-4.3; appendix Fig. 17",
+          "evidence": "Keyframe interpolation and path-latent translations are demonstrated on SVGs."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Fig. 17; Sec. 4.2",
+          "evidence": "Path manipulation examples do not separately quantify preservation of non-target source or pixels."
+        }
+      }
+    },
+    {
+      "id": "E21",
+      "slug": "iconshop",
+      "citation_key": "iconshop",
+      "method": "IconShop",
+      "title": "IconShop: Text-Guided Vector Icon Synthesis with Autoregressive Transformers",
+      "year": "2023",
+      "family": "Generative",
+      "input": "T/S",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2304.14400v4",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "ac3253025071a90dbc94d1f0af726c038f62f77095013847dcfd5e6843ddd081",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3",
+          "evidence": "Path spans need not correspond to semantic object or part labels."
+        },
+        "organization": {
+          "label": "Paths",
+          "evidence_type": "",
+          "locator": "Secs. 3.1-3.3",
+          "evidence": "The representation is an SVG path-command sequence."
+        },
+        "compactness": {
+          "label": "Preprocessing",
+          "evidence_type": "M",
+          "locator": "Sec. 4.1",
+          "evidence": "The training SVGs are simplified and normalized; this is preprocessing evidence."
+        },
+        "edit_operations": {
+          "label": "G,O",
+          "evidence_type": "D",
+          "locator": "Sec. 5.1; Fig. 7",
+          "evidence": "Causal masking supports replacing selected path spans with random or text-guided completions."
+        },
+        "non_target_preservation": {
+          "label": "Fixed context",
+          "evidence_type": "M",
+          "locator": "Sec. 3.3",
+          "evidence": "Left/right source context is retained while the masked span is generated; changed paths may still affect rendered non-target regions."
+        }
+      }
+    },
+    {
+      "id": "E22",
+      "slug": "strokenuwa",
+      "citation_key": "strokenuwa",
+      "method": "StrokeNUWA",
+      "title": "StrokeNUWA: Tokenizing Strokes for Vector Graphic Synthesis",
+      "year": "2024",
+      "family": "Generative",
+      "input": "T",
+      "main_table": true,
+      "documented_structure_or_edit": false,
+      "source_url": "https://arxiv.org/html/2401.17093v1",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "1a188d8d2f54b0ece75bcc47ee6de714c0b425a4ce27029c8b33d770efd7ce4e",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3.2",
+          "evidence": "Learned stroke tokens do not establish object or part correspondence."
+        },
+        "organization": {
+          "label": "Paths",
+          "evidence_type": "",
+          "locator": "Secs. 3.1-3.2",
+          "evidence": "Compressed latent tokens decode into SVG paths; they are not exported reusable SVG components."
+        },
+        "compactness": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3.2; Table 2",
+          "evidence": "Reported compression concerns internal token sequences, not demonstrated source-level path or file simplification."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "Text-to-SVG evaluation does not establish a local editing operation."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "No edit-specific non-target preservation test is established."
+        }
+      }
+    },
+    {
+      "id": "E23",
+      "slug": "svgbuilder",
+      "citation_key": "svgbuilder",
+      "method": "SVGBuilder",
+      "title": "SVGBuilder: Component-Based Colored SVG Generation with Text-Guided Autoregressive Transformers",
+      "year": "2025",
+      "family": "Generative",
+      "input": "T",
+      "main_table": false,
+      "documented_structure_or_edit": false,
+      "source_url": "https://arxiv.org/html/2412.10488v4",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "1503a6e6e36aa7df3b2876c12fd5d2ba968a1df63b53a1b7f685ea56023d7167",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Methodology: Component Library Construction",
+          "evidence": "A component is a normalized path, not necessarily a semantic object or part."
+        },
+        "organization": {
+          "label": "Paths",
+          "evidence_type": "",
+          "locator": "Appendix B: Remove <g> Tags",
+          "evidence": "SVG groups are flattened during preparation; library identifiers are not proof of exported SVG reuse or groups."
+        },
+        "compactness": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Methodology: Component Library Construction",
+          "evidence": "Deduplicating the internal path library reduces vocabulary redundancy, not necessarily the generated SVG source."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Experiments",
+          "evidence": "Composition from a library is not a demonstrated edit of an existing SVG."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Experiments",
+          "evidence": "No edit-specific preservation test is established."
+        }
+      }
+    },
+    {
+      "id": "E24",
+      "slug": "starvector",
+      "citation_key": "starvector",
+      "method": "StarVector",
+      "title": "StarVector: Generating Scalable Vector Graphics Code from Images and Text",
+      "year": "2025",
+      "family": "Generative",
+      "input": "T/I",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2312.11556v4",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "e7d85f116ea79d7606f3510afe7d7428e59ccd26b233005689b32c56dad11153",
+      "cells": {
+        "semantic_units": {
+          "label": "Geom./text",
+          "evidence_type": "D",
+          "locator": "Fig. 2; Sec. 4",
+          "evidence": "Recognizable geometric shapes and text are mapped to corresponding native SVG primitives; object grouping is not established."
+        },
+        "organization": {
+          "label": "Native elements",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "The model generates SVG markup, including shape and text elements."
+        },
+        "compactness": {
+          "label": "Code size",
+          "evidence_type": "Q",
+          "locator": "Sec. 6; Table 1",
+          "evidence": "Output code length is reported alongside reconstruction metrics; values are protocol-dependent."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 6",
+          "evidence": "Native editable primitives alone do not establish an editing experiment."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 6",
+          "evidence": "No edit-specific non-target preservation evaluation is established."
+        }
+      }
+    },
+    {
+      "id": "E25",
+      "slug": "llm4svg",
+      "citation_key": "llm4svg",
+      "method": "LLM4SVG",
+      "title": "Empowering LLMs to Understand and Generate Complex Vector Graphics",
+      "year": "2025",
+      "family": "Generative",
+      "input": "T/I",
+      "main_table": false,
+      "documented_structure_or_edit": false,
+      "source_url": "https://arxiv.org/html/2412.11102v3",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "517a95c13b39003a5e9d134cd89c0a203642e323bcee993b85cacc7c8965a6f9",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3",
+          "evidence": "Group-related training tasks do not demonstrate reliable semantic grouping in generated output."
+        },
+        "organization": {
+          "label": "Native elements",
+          "evidence_type": "",
+          "locator": "Sec. 3",
+          "evidence": "The model handles SVG tags and attributes."
+        },
+        "compactness": {
+          "label": "Preprocessing",
+          "evidence_type": "M",
+          "locator": "Sec. 3",
+          "evidence": "Lossless cleaning removes redundant source attributes and unused content in training data."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Conclusion and experiments",
+          "evidence": "Iterative language editing is discussed as future work rather than a validated existing-SVG editing task."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Experiments",
+          "evidence": "No edit-specific preservation evaluation is established."
+        }
+      }
+    },
+    {
+      "id": "E26",
+      "slug": "omnisvg",
+      "citation_key": "omnisvg",
+      "method": "OmniSVG",
+      "title": "OmniSVG: A Unified Scalable Vector Graphics Generation Model",
+      "year": "2025",
+      "family": "Generative",
+      "input": "T/I",
+      "main_table": false,
+      "documented_structure_or_edit": false,
+      "source_url": "https://arxiv.org/html/2504.06263v3",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "2917c33ebdc8f13bee5e624d4572f76828489f80a89dfd58fab6292c2df2faac",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 3-4",
+          "evidence": "Colored path tokens do not explicitly represent semantic groups."
+        },
+        "organization": {
+          "label": "Paths",
+          "evidence_type": "",
+          "locator": "Secs. 3-4",
+          "evidence": "SVGs are normalized to path commands and colors."
+        },
+        "compactness": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "Coordinate-pair tokenization shortens internal sequences; this alone does not reduce decoded path complexity."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Experiments",
+          "evidence": "Text/image-conditioned generation is not an existing-SVG editing task."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Experiments",
+          "evidence": "No edit-specific preservation evaluation is established."
+        }
+      }
+    },
+    {
+      "id": "E27",
+      "slug": "svgen",
+      "citation_key": "svgen",
+      "method": "SVGen",
+      "title": "SVGen: Interpretable Vector Graphics Generation with Large Language Models",
+      "year": "2025",
+      "family": "Generative",
+      "input": "T",
+      "main_table": false,
+      "documented_structure_or_edit": false,
+      "source_url": "https://arxiv.org/html/2508.09168v1",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "81b11d14cb349d67840cb9d9b0e891eef6b05dcf72e7f12bea99e42fc538779c",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3",
+          "evidence": "Reasoning plans and integrity rewards do not establish semantic correspondence of output paths."
+        },
+        "organization": {
+          "label": "Paths",
+          "evidence_type": "",
+          "locator": "Sec. 3",
+          "evidence": "The dataset is normalized to SVG path representations."
+        },
+        "compactness": {
+          "label": "Count matching",
+          "evidence_type": "M",
+          "locator": "Sec. 4.3",
+          "evidence": "A path-quantity reward matches reference counts; it does not simply minimize path count."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Experiments",
+          "evidence": "The paper establishes text-to-SVG generation rather than localized editing of input SVGs."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Experiments",
+          "evidence": "No edit-specific preservation test is established."
+        }
+      }
+    },
+    {
+      "id": "E28",
+      "slug": "svgthinker",
+      "citation_key": "svgthinker",
+      "method": "SVGThinker",
+      "title": "SVGThinker: Instruction-Aligned and Reasoning-Driven Text-to-SVG Generation",
+      "year": "2025",
+      "family": "Generative",
+      "input": "T",
+      "main_table": false,
+      "documented_structure_or_edit": false,
+      "source_url": "https://arxiv.org/html/2509.24299v1",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "d99f80581e8b0534b0453251d25e111e086b5335ce6816272e8312beb49b03ba",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 3-4",
+          "evidence": "Sequential visual reasoning does not by itself establish semantic object grouping in output code."
+        },
+        "organization": {
+          "label": "Native elements",
+          "evidence_type": "",
+          "locator": "Sec. 4; Table 1",
+          "evidence": "The generated SVG uses several native primitive types."
+        },
+        "compactness": {
+          "label": "File/primitive size",
+          "evidence_type": "Q",
+          "locator": "Table 1",
+          "evidence": "File size and primitive counts are reported; different primitive types are not equivalent units of complexity."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4; Fig. 5",
+          "evidence": "The illustrated changes modify generation prompts; fixed existing-SVG source is not established as input."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Fig. 5",
+          "evidence": "Prompt variations do not establish preservation of non-target source."
+        }
+      }
+    },
+    {
+      "id": "E29",
+      "slug": "reason-svg",
+      "citation_key": "reason-svg",
+      "method": "Reason-SVG",
+      "title": "Reason-SVG: Enhancing Structured Reasoning for Vector Graphics Generation with Reinforcement Learning",
+      "year": "2026",
+      "family": "Generative",
+      "input": "T",
+      "main_table": false,
+      "documented_structure_or_edit": false,
+      "source_url": "https://arxiv.org/html/2505.24499v2",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "4207c1f09204433ebbde4ec3459d4d1014e1d6aa810caa7b1d5d4fcaead46508",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4.1",
+          "evidence": "Drawing-with-Thought structures the rationale, not necessarily the generated source units."
+        },
+        "organization": {
+          "label": "Native elements",
+          "evidence_type": "",
+          "locator": "Secs. 3.1, 4",
+          "evidence": "The model produces SVG code following a rationale."
+        },
+        "compactness": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4.2",
+          "evidence": "Format, renderability, alignment and aesthetic rewards do not directly establish source compactness."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 5",
+          "evidence": "Generation quality is evaluated without a localized input-SVG edit protocol."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 5",
+          "evidence": "No edit-specific non-target preservation test is established."
+        }
+      }
+    },
+    {
+      "id": "E30",
+      "slug": "vhector",
+      "citation_key": "vhector",
+      "method": "vHector",
+      "title": "vHector and HeisenVec: Scalable Vector Graphics Generation Through Large Language Models",
+      "year": "2025",
+      "family": "Generative",
+      "input": "T",
+      "main_table": false,
+      "documented_structure_or_edit": false,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/20b5750c81b8ef055bd99b4915fe29a3-Paper-Datasets_and_Benchmarks_Track.pdf",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "065ed110b588107282ecdc31710a8cfb6d8358c76e0841eb67d2ff16b050352a",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Preprocessing; Fig. 5",
+          "evidence": "Normalized paths have no explicit semantic part labels."
+        },
+        "organization": {
+          "label": "Paths",
+          "evidence_type": "",
+          "locator": "Fig. 5",
+          "evidence": "Shape primitives are converted to paths with inline styles and transforms."
+        },
+        "compactness": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Tokenization section",
+          "evidence": "A dedicated vocabulary shortens model sequences, not necessarily the decoded source."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Experiments",
+          "evidence": "The evaluated task is text-to-SVG generation, not editing an existing SVG."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Experiments",
+          "evidence": "No edit-specific preservation test is established."
+        }
+      }
+    },
+    {
+      "id": "E31",
+      "slug": "internsvg",
+      "citation_key": "internsvg",
+      "method": "InternSVG",
+      "title": "InternSVG: Towards Unified SVG Tasks with Multimodal Large Language Models",
+      "year": "2026",
+      "family": "Generative",
+      "input": "T/I/S/V",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2510.11341v4",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "a79462d09937d1cb8f45f336b03ed9d3f25022101c11870e4983f7cdad6c8e19",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3.1",
+          "evidence": "Preserving group markup in data does not establish semantic object alignment in generated outputs."
+        },
+        "organization": {
+          "label": "Native elements",
+          "evidence_type": "",
+          "locator": "Sec. 3.1",
+          "evidence": "The representation retains SVG tags, attributes and group structure."
+        },
+        "compactness": {
+          "label": "Code size",
+          "evidence_type": "Q",
+          "locator": "Sec. 5.2; Table 2",
+          "evidence": "The image-to-SVG comparison reports output code length; internal tokenizer compression is a separate mechanism."
+        },
+        "edit_operations": {
+          "label": "G,S,O",
+          "evidence_type": "Q",
+          "locator": "Secs. 3.1.1, 3.2.1; Table 2",
+          "evidence": "An input SVG and instruction define edits to color, geometry, quantity and semantics, evaluated on SArena-Icon."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3.2.1; Table 2",
+          "evidence": "DINO, SSIM, LPIPS and PSNR compare complete edited images, not isolated non-target regions."
+        }
+      }
+    },
+    {
+      "id": "E32",
+      "slug": "vanim",
+      "citation_key": "vanim",
+      "method": "VAnim",
+      "title": "VAnim: Rendering-Aware Sparse State Modeling for Structure-Preserving Vector Animation",
+      "year": "2026",
+      "family": "Generative",
+      "input": "S+T",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2605.01517v1",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "08f29eb4a1a76f6cfd7467ae7c713249b4aa3cc104287dc58cddd5518e6a205a",
+      "cells": {
+        "semantic_units": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 3.1-3.3",
+          "evidence": "Persistent node IDs identify input elements; automatic semantic object grouping is not established."
+        },
+        "organization": {
+          "label": "DOM/IDs",
+          "evidence_type": "M",
+          "locator": "Secs. 3.1-3.3",
+          "evidence": "Animation states refer to existing source elements by persistent identifiers."
+        },
+        "compactness": {
+          "label": "Sparse updates",
+          "evidence_type": "M",
+          "locator": "Sec. 2.2; Secs. 3.2-3.3",
+          "evidence": "Only changing animation fields are encoded; this concerns animation updates, not static-SVG minimization."
+        },
+        "edit_operations": {
+          "label": "G,A",
+          "evidence_type": "D",
+          "locator": "Sec. 4.3",
+          "evidence": "Instructions animate and deform an existing static SVG through predicted sparse states."
+        },
+        "non_target_preservation": {
+          "label": "Fixed fields",
+          "evidence_type": "M",
+          "locator": "Sec. 2.2; Secs. 3.2-3.3",
+          "evidence": "Fields not participating in an update are retained; global identity metrics are not non-target pixel guarantees."
+        }
+      }
+    },
+    {
+      "id": "E33",
+      "slug": "chat2svg",
+      "citation_key": "chat2svg",
+      "method": "Chat2SVG",
+      "title": "Chat2SVG: Vector Graphics Generation with Large Language Models and Image Diffusion Models",
+      "year": "2025",
+      "family": "Hybrid",
+      "input": "T/S",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2411.16602v2",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "b69fb85814d3d2b18962a0328f1f3565a37f95a5a8ac1dd2bab8546b3e37b823",
+      "cells": {
+        "semantic_units": {
+          "label": "Objects",
+          "evidence_type": "M",
+          "locator": "Sec. 3.1",
+          "evidence": "The initial SVG template attaches semantic identifiers to its shapes."
+        },
+        "organization": {
+          "label": "Labeled paths",
+          "evidence_type": "M",
+          "locator": "Secs. 3.1, 3.3",
+          "evidence": "Shape identifiers support selecting source units for iterative editing."
+        },
+        "compactness": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 3.2",
+          "evidence": "Curvature regularization and increased control-point density do not directly minimize output size."
+        },
+        "edit_operations": {
+          "label": "G,S,O",
+          "evidence_type": "D",
+          "locator": "Secs. 3.3, 4.3",
+          "evidence": "Multi-round instructions modify, delete and add shapes in an existing SVG."
+        },
+        "non_target_preservation": {
+          "label": "Frozen shapes",
+          "evidence_type": "M",
+          "locator": "Sec. 3.3",
+          "evidence": "Only changed shapes are optimized during an edit; unchanged source shapes are preserved, without guaranteeing unchanged occluded pixels."
+        }
+      }
+    },
+    {
+      "id": "E34",
+      "slug": "layertracer",
+      "citation_key": "layertracer",
+      "method": "LayerTracer",
+      "title": "LayerTracer: Cognitive-Aligned Layered SVG Synthesis via Diffusion Transformer",
+      "year": "2025",
+      "family": "Hybrid",
+      "input": "T/I",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2502.01105v3",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "6a07053272085f2a4e0cb74c1ef085d4947037b3e96e89a03f4129a6145d5dcb",
+      "cells": {
+        "semantic_units": {
+          "label": "Semantic layers",
+          "evidence_type": "D",
+          "locator": "Sec. 4.2; Figs. 3-5",
+          "evidence": "Examples show separated semantic content in generated construction sequences and final layers."
+        },
+        "organization": {
+          "label": "Layers",
+          "evidence_type": "M",
+          "locator": "Sec. 3.6",
+          "evidence": "Differential raster layers are separately vectorized and merged into one SVG."
+        },
+        "compactness": {
+          "label": "Shape count",
+          "evidence_type": "Q",
+          "locator": "Sec. 4.3; Tables 1-2",
+          "evidence": "Generated shape counts are reported; fewer shapes alone do not establish semantic correctness."
+        },
+        "edit_operations": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 4.2-4.3",
+          "evidence": "Layered outputs and editability claims are not a demonstrated before/after editing protocol."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 4",
+          "evidence": "No edit-specific non-target preservation test is established."
+        }
+      }
+    },
+    {
+      "id": "E35",
+      "slug": "semlayer",
+      "citation_key": "semlayer",
+      "method": "SemLayer",
+      "title": "SemLayer: Semantic-aware Generative Segmentation and Layer Construction for Abstract Icons",
+      "year": "2026",
+      "family": "Hybrid",
+      "input": "I",
+      "main_table": true,
+      "documented_structure_or_edit": true,
+      "source_url": "https://arxiv.org/html/2603.24039v1",
+      "checked_on": "2026-10-10",
+      "source_text_sha256": "d8a35ef84a283576fcafafdee1c69ca845445d50e155cb7acec5d372b58a202d",
+      "cells": {
+        "semantic_units": {
+          "label": "Parts",
+          "evidence_type": "M",
+          "locator": "Secs. 3.2-3.4",
+          "evidence": "Semantic segmentation identifies icon parts, followed by amodal completion."
+        },
+        "organization": {
+          "label": "Completed layers",
+          "evidence_type": "M",
+          "locator": "Secs. 3.3-3.4",
+          "evidence": "Completed parts are assigned stacking order and assembled as layered SVGs."
+        },
+        "compactness": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Secs. 3, 5",
+          "evidence": "Layer construction does not itself establish source-size minimization."
+        },
+        "edit_operations": {
+          "label": "G,S,A",
+          "evidence_type": "D",
+          "locator": "Sec. 5.5; Fig. 6",
+          "evidence": "Applications show recoloring, rotation, rescaling and animation of recovered components."
+        },
+        "non_target_preservation": {
+          "label": "NR",
+          "evidence_type": "",
+          "locator": "Sec. 5.5",
+          "evidence": "Editing examples are shown without a separate non-target preservation measurement or constraint."
+        }
+      }
+    }
+  ]
+}
