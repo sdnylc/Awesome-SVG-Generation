@@ -19,13 +19,15 @@ The resource contains the survey's organized results, beyond its bibliography:
 
 - [Definitions, research questions and open challenges](docs/overview.md)
 - [Taxonomy, method families and technical analysis](docs/taxonomy.md)
-- [35-method comparison, all five capability aspects and primary-source evidence](comparison/README.md), with a [machine-readable ledger](comparison/method-evidence.json)
+- [Complete comparison: 68 SVG-output contributions plus six contextual methods, with primary-source evidence](comparison/README.md), with a [machine-readable ledger](comparison/method-evidence.json)
 - [Datasets, benchmarks, metrics and reported quantitative results](docs/evaluation.md)
 - [Applications and their structural requirements](docs/applications.md)
 - [Search scope, inclusion criteria and related surveys](docs/scope-and-related-work.md)
+- [83-work contribution audit and all inclusion decisions](literature/corpus-audit.md), with [CSV](literature/corpus-audit.csv) and [JSON](literature/corpus-audit.json)
+- [Fixed representative-selection protocol](literature/audit-protocol.md), [all candidates and ranks](literature/representative-selection.md), and [citation snapshot](literature/citation-snapshot.json)
 - [Complete literature inventory](literature/README.md), [BibTeX](literature/bibliography.bib) and [citation mapping](literature/coverage.json)
 
-The main paper selects 15 methods; the complete comparison has 35 audited methods. The literature inventory covers the broader corpus. Quantitative results retain their source protocols and are not newly reproduced experiments.
+The appendix accounts for all 83 cited works by contribution type: 68 Method, two System, two Dataset, seven Benchmark, two Survey and two Analysis. Including four secondary methods yields 74 comparison entries (68 SVG-output contributions plus six contextual methods with N/A SVG columns). The main paper selects 15 examples by fixed coverage lenses and publication/citation rules. Quantitative results retain their source protocols and are not newly reproduced experiments.
 <!-- full-resource:end -->
 
 ## October 2026 Literature Synchronization
