@@ -85,10 +85,11 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -106,10 +107,11 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "table/dataset.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones",
@@ -139,11 +141,13 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "table/dataset.tex",
         "figures/application_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones",
@@ -160,9 +164,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
-        "appendix.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Optimized Representations"
@@ -178,8 +183,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex"
       ],
       "method_facets": [
@@ -197,9 +202,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
-        "table/structure_editability.tex"
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones",
@@ -216,10 +222,11 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -237,10 +244,11 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Optimization Granularity",
@@ -258,8 +266,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex"
       ],
       "method_facets": [
@@ -276,9 +284,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
-        "appendix.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -308,10 +317,12 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -357,8 +368,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex"
       ],
       "method_facets": [
@@ -376,10 +387,12 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones",
@@ -410,7 +423,8 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Optimization Granularity",
@@ -429,8 +443,8 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
-        "appendix.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -449,8 +463,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex"
       ],
       "method_facets": [
@@ -483,7 +497,8 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -501,8 +516,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex"
       ],
       "method_facets": [
@@ -544,7 +559,8 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
-        "appendix.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -563,10 +579,12 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones",
@@ -600,8 +618,8 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
-        "appendix.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -633,8 +651,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex"
       ],
       "method_facets": [
@@ -669,8 +687,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex"
       ],
       "method_facets": [
@@ -687,8 +705,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex"
       ],
       "method_facets": [
@@ -767,9 +785,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
-        "appendix.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -802,7 +821,8 @@
         "main.tex",
         "figures/taxonomy_tree.tex",
         "table/dataset.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones",
@@ -833,9 +853,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
-        "appendix.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Optimization Granularity",
@@ -852,9 +873,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
-        "appendix.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -873,8 +895,8 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
-        "appendix.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Optimization Granularity",
@@ -891,9 +913,12 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
-        "figures/application_tree.tex"
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones",
@@ -924,7 +949,9 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex"
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Optimization Granularity",
@@ -942,12 +969,13 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "table/dataset.tex",
         "table/benchmark.tex",
         "figures/application_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones",
@@ -980,12 +1008,14 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "table/dataset.tex",
         "table/benchmark.tex",
         "figures/application_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones"
@@ -1018,11 +1048,12 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "table/dataset.tex",
         "figures/application_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones",
@@ -1039,9 +1070,10 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
-        "appendix.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Initialization",
@@ -1073,11 +1105,12 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "table/dataset.tex",
         "figures/application_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Training Strategies"
@@ -1107,7 +1140,8 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Training Strategies"
@@ -1123,8 +1157,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex"
       ],
       "method_facets": [
@@ -1190,7 +1224,8 @@
         "main.tex",
         "figures/taxonomy_tree.tex",
         "table/dataset.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: SVG Representation and Tokenization",
@@ -1221,8 +1256,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex"
       ],
       "method_facets": [
@@ -1256,11 +1291,12 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
+        "table/structure_editability_main.tex",
         "figures/taxonomy_tree.tex",
-        "appendix.tex",
         "table/dataset.tex",
         "table/benchmark.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones",
@@ -1278,10 +1314,11 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Optimization Granularity",
@@ -1327,7 +1364,8 @@
       "citation_locations": [
         "main.tex",
         "figures/taxonomy_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Training Strategies"
@@ -1370,9 +1408,12 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
-        "figures/application_tree.tex"
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Optimization-based: Optimization Objectives"
@@ -1388,8 +1429,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex"
       ],
       "method_facets": [
@@ -1417,10 +1458,12 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
+        "table/structure_editability_main.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex",
-        "table/structure_editability.tex"
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
       ],
       "method_facets": [
         "Generative-model-based: Model Backbones",
@@ -1438,8 +1481,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex"
       ],
       "method_facets": [
@@ -1456,8 +1499,8 @@
       "cited": true,
       "citation_locations": [
         "main.tex",
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "table/dataset.tex",
         "figures/application_tree.tex"
       ],
@@ -1488,8 +1531,8 @@
       "role": "SVG literature",
       "cited": true,
       "citation_locations": [
-        "figures/taxonomy_tree.tex",
         "appendix.tex",
+        "figures/taxonomy_tree.tex",
         "figures/application_tree.tex"
       ],
       "method_facets": [],

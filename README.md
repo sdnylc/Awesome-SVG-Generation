@@ -22,9 +22,25 @@ Scalable Vector Graphics (SVG) generation is not merely image generation in anot
 - **Generative model-based methods** train forward models that directly generate SVG commands, path tokens, latent variables, or SVG code.
 - **Hybrid / cross-family methods** combine learned planning, SVG code generation, image diffusion, optimization, repair, or external vectorization.
 
-![Taxonomy](assets/taxonomy.png)
+![Taxonomy](assets/taxonomy-current.png)
 
-*The taxonomy image is an earlier overview. The current method-section mapping is available in the literature inventory below.*
+*The taxonomy figure and technical analysis are synchronized with the October revision.*
+
+<!-- full-resource:start -->
+## Complete Survey Resource
+
+The resource contains the survey's organized results, beyond its bibliography:
+
+- [Definitions, research questions and open challenges](docs/overview.md)
+- [Taxonomy, method families and technical analysis](docs/taxonomy.md)
+- [35-method comparison, all five capability aspects and primary-source evidence](comparison/README.md), with a [machine-readable ledger](comparison/method-evidence.json)
+- [Datasets, benchmarks, metrics and reported quantitative results](docs/evaluation.md)
+- [Applications and their structural requirements](docs/applications.md)
+- [Search scope, inclusion criteria and related surveys](docs/scope-and-related-work.md)
+- [Complete literature inventory](literature/README.md), [BibTeX](literature/bibliography.bib) and [citation mapping](literature/coverage.json)
+
+The main paper selects 15 methods; the complete comparison has 35 audited methods. The literature inventory covers the broader corpus. Quantitative results retain their source protocols and are not newly reproduced experiments.
+<!-- full-resource:end -->
 
 ## October 2026 Literature Synchronization
 

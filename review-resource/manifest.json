@@ -1,0 +1,19 @@
+{
+  "snapshot": "2026-10-10",
+  "contents": {
+    "README.md": "2d444aed9b2527e270aa4630b1d6ab66710f695cdcb4988ce6dffc04a04f8523",
+    "assets/method-families.png": "ba57809369b954ee93b99c2fd487dc724b86b77d78990aae9e6cc05ab5398ed3",
+    "assets/taxonomy-current.png": "0f826a6966012b8b1c5d7d346af6766e722eb52d492fff2a35f11b89fd336ca6",
+    "comparison/README.md": "04bbd8143297b22a113ed92112a2b1fe293b0180aeb3ca1e0ec1b96b91eca151",
+    "comparison/method-evidence.json": "743b5bead0272df460fd7346a44dabcbfb31be662ff95524aaffa7637411e09f",
+    "docs/applications.md": "47ed5b3a867aaa4d90ee920a0d05da9bfd90e5fcbf3ca6302ca4e613f846e677",
+    "docs/evaluation.md": "a7ddc5998ff290f03e6e816c9d310b68c5381c77fef684c7f8d1246f3b51033b",
+    "docs/overview.md": "c96d84d06d66b9cc4203a809de4a58038673c17841f25041aec2434fe0b3729e",
+    "docs/scope-and-related-work.md": "e403ded8b46d82f505d0d374b4e65f1ff8cc31ca9f8fa0f1cd50d9df6ac2e2f8",
+    "docs/taxonomy.md": "5e1caa4ca82fb4f3462a8f1d490e9f01b6e3b40e920c296ddfb62939d92537ff",
+    "literature/README.md": "9cfccc03cd01be735a582f615bcfa223924508c7956089f2b2e49e43024edd66",
+    "literature/bibliography.bib": "1df43e5b9c8ce97b01ac65441b12796cddcb753e9e9905abe08f65a2ee27e262",
+    "literature/coverage.json": "7fa108e4b3978e1bedb6a59412c5b2390b3b38780ade9a29193427cad5b344fc"
+  },
+  "scope": "Complete organized survey resource: taxonomy, method evidence, datasets, benchmarks, metrics, reported results, applications, challenges and bibliography. No manuscript source, reviewer files, Git history or project-owner metadata."
+}

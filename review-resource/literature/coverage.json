@@ -1,0 +1,1941 @@
+{
+  "snapshot_date": "2026-10-10",
+  "declared_search_cutoff": "2026-07-26",
+  "count_unit": "BibTeX key; not an independently deduplicated search record",
+  "counts": {
+    "SVG literature": {
+      "cited": 83,
+      "bibliography_only": 6
+    },
+    "Supporting reference": {
+      "cited": 18,
+      "bibliography_only": 10
+    }
+  },
+  "records": [
+    {
+      "key": "Sun2007ImageVectorizationOptimized",
+      "title": "Image vectorization using optimized gradient meshes",
+      "year": "2007",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://doi.org/10.1145/1275808.1276391",
+      "venue_as_recorded": "ACM SIGGRAPH 2007 papers"
+    },
+    {
+      "key": "diffusion-curves",
+      "title": "Diffusion Curves: A Vector Representation for Smooth-Shaded Images",
+      "year": "2008",
+      "role": "SVG literature",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "https://doi.org/10.1145/1360612.1360691",
+      "venue_as_recorded": "ACM Transactions on Graphics"
+    },
+    {
+      "key": "Xie2014HierarchicalDiffusionCurves",
+      "title": "Hierarchical diffusion curves for accurate automatic image vectorization",
+      "year": "2014",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Granularity"
+      ],
+      "url": "https://doi.org/10.1145/2661229.2661275",
+      "venue_as_recorded": "ACM Transactions on Graphics"
+    },
+    {
+      "key": "Yang2016EffectiveClipartImage",
+      "title": "Effective Clipart Image Vectorization through Direct Optimization of Bezigons",
+      "year": "2016",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://doi.org/10.1109/tvcg.2015.2440273",
+      "venue_as_recorded": "IEEE Transactions on Visualization and Computer Graphics"
+    },
+    {
+      "key": "photo2clipart",
+      "title": "Photo2ClipArt: Image Abstraction and Vectorization Using Layered Linear Gradients",
+      "year": "2017",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://openalex.org/W4299445957",
+      "venue_as_recorded": "HAL (Le Centre pour la Communication Scientifique Directe)"
+    },
+    {
+      "key": "Lopes2019LearnedRepresentationScalable",
+      "title": "A Learned Representation for Scalable Vector Graphics",
+      "year": "2019",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "table/dataset.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones",
+        "Generative-model-based: SVG Representation and Tokenization"
+      ],
+      "url": "https://doi.org/10.1109/iccv.2019.00802",
+      "venue_as_recorded": "2019 IEEE/CVF International Conference on Computer Vision (ICCV)"
+    },
+    {
+      "key": "figr",
+      "title": "FIGR: Few-Shot Image Generation with Reptile",
+      "year": "2019",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "table/dataset.tex"
+      ],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/1901.02199",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "deepsvg",
+      "title": "DeepSVG: A Hierarchical Generative Network for Vector Graphics Animation",
+      "year": "2020",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "table/dataset.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones",
+        "Generative-model-based: SVG Representation and Tokenization"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2007.11301",
+      "venue_as_recorded": "arXiv (Cornell University)"
+    },
+    {
+      "key": "diffvg",
+      "title": "Differentiable vector graphics rasterization for editing and learning",
+      "year": "2020",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://doi.org/10.1145/3414685.3417871",
+      "venue_as_recorded": "ACM Transactions on Graphics"
+    },
+    {
+      "key": "deepvecfont",
+      "title": "DeepVecFont: Synthesizing High-quality Vector Fonts via Dual-modality Learning",
+      "year": "2021",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones",
+        "Generative-model-based: SVG Representation and Tokenization"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2110.06688",
+      "venue_as_recorded": "arXiv (Cornell University)"
+    },
+    {
+      "key": "im2vec",
+      "title": "Im2Vec: Synthesizing Vector Graphics without Vector Supervision",
+      "year": "2021",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones",
+        "Generative-model-based: SVG Representation and Tokenization"
+      ],
+      "url": "https://doi.org/10.1109/cvprw53098.2021.00241",
+      "venue_as_recorded": "2021 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)"
+    },
+    {
+      "key": "clipasso",
+      "title": "CLIPasso: Semantically-Aware Object Sketching",
+      "year": "2022",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Objectives",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2202.05822",
+      "venue_as_recorded": "arXiv (Cornell University)"
+    },
+    {
+      "key": "clipdraw",
+      "title": "CLIPDraw: Exploring Text-To-Drawing Synthesis Through Language-Image Encoders",
+      "year": "2022",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://doi.org/10.52202/068431-0376",
+      "venue_as_recorded": "Advances in Neural Information Processing Systems 35"
+    },
+    {
+      "key": "styleclipdraw",
+      "title": "StyleCLIPDraw: Coupling Content and Style in Text-to-Drawing Translation",
+      "year": "2022",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://www.ijcai.org/proceedings/2022/688",
+      "venue_as_recorded": "Proceedings of the Thirty-First International Joint Conference on Artificial Intelligence"
+    },
+    {
+      "key": "live",
+      "title": "Towards Layer-wise Image Vectorization",
+      "year": "2022",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://doi.org/10.1109/cvpr52688.2022.01583",
+      "venue_as_recorded": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "beyond-pixels",
+      "title": "Beyond Pixels: Exploring Human-Readable SVG Generation for Simple Images with Vision Language Models",
+      "year": "2023",
+      "role": "SVG literature",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "https://doi.org/10.48550/arxiv.2311.15543",
+      "venue_as_recorded": "arXiv (Cornell University)"
+    },
+    {
+      "key": "clipascene",
+      "title": "CLIPascene: Scene Sketching with Different Types and Levels of Abstraction",
+      "year": "2023",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Objectives",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://doi.org/10.1109/iccv51070.2023.00383",
+      "venue_as_recorded": "2023 IEEE/CVF International Conference on Computer Vision (ICCV)"
+    },
+    {
+      "key": "clipdrawx",
+      "title": "CLIPDrawX: Primitive-based Explanations for Text Guided Sketch Synthesis",
+      "year": "2023",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/2312.02345",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "diagrammergpt",
+      "title": "DiagrammerGPT: Generating Open-Domain, Open-Platform Diagrams via LLM Planning",
+      "year": "2023",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [],
+      "url": "https://doi.org/10.48550/arxiv.2310.12128",
+      "venue_as_recorded": "arXiv (Cornell University)"
+    },
+    {
+      "key": "diffsketcher",
+      "title": "DiffSketcher: Text Guided Vector Sketch Synthesis through Latent Diffusion Models",
+      "year": "2023",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://doi.org/10.52202/075280-0698",
+      "venue_as_recorded": "Advances in Neural Information Processing Systems 36"
+    },
+    {
+      "key": "iconshop",
+      "title": "IconShop: Text-Guided Vector Icon Synthesis with Autoregressive Transformers",
+      "year": "2023",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones",
+        "Generative-model-based: SVG Representation and Tokenization"
+      ],
+      "url": "https://doi.org/10.1145/3618364",
+      "venue_as_recorded": "ACM Transactions on Graphics"
+    },
+    {
+      "key": "Cai2023LeveragingLargeLanguage",
+      "title": "Leveraging Large Language Models for Scalable Vector Graphics-Driven Image Understanding",
+      "year": "2023",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "table/benchmark.tex"
+      ],
+      "method_facets": [],
+      "url": "https://doi.org/10.48550/arxiv.2306.06094",
+      "venue_as_recorded": "arXiv (Cornell University)"
+    },
+    {
+      "key": "vectorfusion",
+      "title": "VectorFusion: Text-to-SVG by Abstracting Pixel-Based Diffusion Models",
+      "year": "2023",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://doi.org/10.1109/cvpr52729.2023.00190",
+      "venue_as_recorded": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "vectortalker",
+      "title": "VectorTalker: SVG Talking Face Generation with Progressive Vectorisation",
+      "year": "2023",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2312.11568",
+      "venue_as_recorded": "arXiv (Cornell University)"
+    },
+    {
+      "key": "word-as-image",
+      "title": "Word-As-Image for Semantic Typography",
+      "year": "2023",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://doi.org/10.1145/3592123",
+      "venue_as_recorded": "ACM Transactions on Graphics"
+    },
+    {
+      "key": "Tian2024SurveySmoothVector",
+      "title": "A Survey of Smooth Vector Graphics: Recent Advances in Representation, Creation, Rasterization, and Image Vectorization",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex"
+      ],
+      "method_facets": [],
+      "url": "https://doi.org/10.1109/tvcg.2022.3220575",
+      "venue_as_recorded": "IEEE Transactions on Visualization and Computer Graphics"
+    },
+    {
+      "key": "craftsvg",
+      "title": "CraftSVG: Multi-Object Text-to-SVG Synthesis via Layout Guided Diffusion",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://arxiv.org/abs/2404.00412",
+      "venue_as_recorded": "CVPR AI Art Gallery"
+    },
+    {
+      "key": "deepicon",
+      "title": "DeepIcon: A Hierarchical Network for Layer-Wise Icon Vectorization",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: SVG Representation and Tokenization"
+      ],
+      "url": "https://doi.org/10.1109/dicta63115.2024.00023",
+      "venue_as_recorded": "2024 International Conference on Digital Image Computing: Techniques and Applications (DICTA)"
+    },
+    {
+      "key": "Xu2024ExploringCapabilityLLMs",
+      "title": "Exploring the Capability of LLMs in Performing Low-Level Visual Analytic Tasks on SVG Data Visualizations",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "table/benchmark.tex"
+      ],
+      "method_facets": [],
+      "url": "https://doi.org/10.1109/vis55277.2024.00033",
+      "venue_as_recorded": "2024 IEEE Visualization and Visual Analytics (VIS)"
+    },
+    {
+      "key": "marvel",
+      "title": "MARVEL: Raster Gray-Level Manga Vectorization via Primitive-Wise Deep Reinforcement Learning",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "https://doi.org/10.1109/tcsvt.2023.3309786",
+      "venue_as_recorded": "IEEE Transactions on Circuits and Systems for Video Technology"
+    },
+    {
+      "key": "sglive",
+      "title": "Segmentation-Guided Layer-Wise Image Vectorization with Gradient Fills",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://doi.org/10.1007/978-3-031-72684-2_10",
+      "venue_as_recorded": "Lecture Notes in Computer Science"
+    },
+    {
+      "key": "strokenuwa",
+      "title": "StrokeNUWA: Tokenizing Strokes for Vector Graphic Synthesis",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones",
+        "Generative-model-based: SVG Representation and Tokenization"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2401.17093",
+      "venue_as_recorded": "arXiv (Cornell University)"
+    },
+    {
+      "key": "supersvg",
+      "title": "SuperSVG: Superpixel-Based Scalable Vector Graphics Synthesis",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimization Granularity"
+      ],
+      "url": "https://doi.org/10.1109/cvpr52733.2024.02351",
+      "venue_as_recorded": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "svgdreamer",
+      "title": "SVGDreamer: Text Guided SVG Generation with Diffusion Model",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://doi.org/10.1109/cvpr52733.2024.00435",
+      "venue_as_recorded": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "svgeditbench",
+      "title": "SVGEditBench: A Benchmark Dataset for Quantitative Assessment of LLM's SVG Editing Capabilities",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "table/benchmark.tex"
+      ],
+      "method_facets": [],
+      "url": "https://doi.org/10.48550/arxiv.2404.13710",
+      "venue_as_recorded": "arXiv (Cornell University)"
+    },
+    {
+      "key": "svgfusion",
+      "title": "SVGFusion: A VAE-Diffusion Transformer for Vector Graphic Generation",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones"
+      ],
+      "url": "https://arxiv.org/abs/2412.10437",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "Zhang2024TextVectorGeneration",
+      "title": "Text-to-Vector Generation with Neural Path Representation",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://doi.org/10.1145/3658204",
+      "venue_as_recorded": "ACM Transactions on Graphics"
+    },
+    {
+      "key": "vecfusion",
+      "title": "VecFusion: Vector Font Generation with Diffusion",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones"
+      ],
+      "url": "https://doi.org/10.1109/cvpr52733.2024.00759",
+      "venue_as_recorded": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "zhao2024m2diffusion",
+      "title": "Vector Graphics Generation via Mutually Impulsed Dual-domain Diffusion",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones"
+      ],
+      "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Zhao_Vector_Graphics_Generation_via_Mutually_Impulsed_Dual-domain_Diffusion_CVPR_2024_paper.html",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "vgbench",
+      "title": "VGBench: Evaluating Large Language Models on Vector Graphics Understanding and Generation",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "table/benchmark.tex"
+      ],
+      "method_facets": [],
+      "url": "https://aclanthology.org/2024.emnlp-main.213/",
+      "venue_as_recorded": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing"
+    },
+    {
+      "key": "Wang2024VisuallyDescriptiveLanguage",
+      "title": "Visually Descriptive Language Model for Vector Graphics Reasoning",
+      "year": "2024",
+      "role": "SVG literature",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "https://doi.org/10.48550/arxiv.2404.06479",
+      "venue_as_recorded": "arXiv (Cornell University)"
+    },
+    {
+      "key": "aniclipart",
+      "title": "AniClipart: Clipart Animation with Text-to-Video Priors",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [],
+      "url": "https://doi.org/10.1007/s11263-024-02306-1",
+      "venue_as_recorded": "International Journal of Computer Vision"
+    },
+    {
+      "key": "Liu2025BZierSplatting",
+      "title": "Bezier Splatting for Fast and Differentiable Vector Graphics Rendering",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "https://doi.org/10.48550/arxiv.2503.16424",
+      "venue_as_recorded": "ArXiv.org"
+    },
+    {
+      "key": "sgpbench",
+      "title": "Can Large Language Models Understand Symbolic Graphics Programs?",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "table/benchmark.tex"
+      ],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/2408.08313",
+      "venue_as_recorded": "International Conference on Learning Representations"
+    },
+    {
+      "key": "chat2svg",
+      "title": "Chat2SVG: Vector Graphics Generation with Large Language Models and Image Diffusion Models",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://doi.org/10.1109/CVPR52734.2025.02206",
+      "venue_as_recorded": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "decomate",
+      "title": "Decomate: Leveraging Generative Models for Co-Creative SVG Animation",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/2511.06297",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "llm4svg",
+      "title": "Empowering LLMs to Understand and Generate Complex Vector Graphics",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/dataset.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones",
+        "Generative-model-based: SVG Representation and Tokenization"
+      ],
+      "url": "https://doi.org/10.1109/cvpr52734.2025.01815",
+      "venue_as_recorded": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "Lee2025TextVisuals",
+      "title": "From Text to Visuals: Using LLMs to Generate Math Diagrams with Vector Graphics",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [],
+      "url": "https://doi.org/10.1007/978-3-031-98459-4_24",
+      "venue_as_recorded": "Artificial Intelligence in Education"
+    },
+    {
+      "key": "Law2025ImageVectorizationDepth",
+      "title": "Image Vectorization with Depth: Convexified Shape Layers with Depth Ordering",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://doi.org/10.1137/24m1692551",
+      "venue_as_recorded": "SIAM Journal on Imaging Sciences"
+    },
+    {
+      "key": "Wang2025LayeredImageVectorization",
+      "title": "Layered Image Vectorization via Semantic Simplification",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://doi.org/10.1109/cvpr52734.2025.00724",
+      "venue_as_recorded": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "layerpeeler",
+      "title": "LayerPeeler: Autoregressive Peeling for Layer-wise Image Vectorization",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://doi.org/10.1145/3757377.3763964",
+      "venue_as_recorded": "Proceedings of the SIGGRAPH Asia 2025 Conference Papers"
+    },
+    {
+      "key": "layertracer",
+      "title": "LayerTracer: Cognitive-Aligned Layered SVG Synthesis via Diffusion Transformer",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Song_LayerTracer_Cognitive-Aligned_Layered_SVG_Synthesis_via_Diffusion_Transformer_ICCV_2025_paper.html",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)"
+    },
+    {
+      "key": "Malashenko2025LeveragingLargeLanguage",
+      "title": "Leveraging Large Language Models For Scalable Vector Graphics Processing: A Review",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex"
+      ],
+      "method_facets": [],
+      "url": "http://arxiv.org/abs/2503.04983v2",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "neuralsvg",
+      "title": "NeuralSVG: An Implicit Representation for Text-to-Vector Generation",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.html",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)"
+    },
+    {
+      "key": "omnisvg",
+      "title": "OmniSVG: A Unified Scalable Vector Graphics Generation Model",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "table/dataset.tex",
+        "table/benchmark.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones",
+        "Generative-model-based: SVG Representation and Tokenization"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2504.06263",
+      "venue_as_recorded": "ArXiv.org"
+    },
+    {
+      "key": "rlrf",
+      "title": "Rendering-Aware Reinforcement Learning for Vector Graphics Generation",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Training Strategies"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2505.20793",
+      "venue_as_recorded": "ArXiv.org"
+    },
+    {
+      "key": "starvector",
+      "title": "StarVector: Generating Scalable Vector Graphics Code from Images and Text",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "table/dataset.tex",
+        "table/benchmark.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones"
+      ],
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Rodriguez_StarVector_Generating_Scalable_Vector_Graphics_Code_from_Images_and_Text_CVPR_2025_paper.html",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "customsvg",
+      "title": "Style Customization of Text-to-Vector Generation with Image Diffusion Priors",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones"
+      ],
+      "url": "https://research.adobe.com/publication/style-customization-of-text-to-vector-generation-with-image-diffusion-priors/",
+      "venue_as_recorded": "ACM SIGGRAPH 2025 Conference Papers"
+    },
+    {
+      "key": "svgbuilder",
+      "title": "SVGBuilder: Component-Based Colored SVG Generation with Text-Guided Autoregressive Transformers",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "table/dataset.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones",
+        "Generative-model-based: SVG Representation and Tokenization"
+      ],
+      "url": "https://doi.org/10.1609/aaai.v39i3.32236",
+      "venue_as_recorded": "Proceedings of the AAAI Conference on Artificial Intelligence"
+    },
+    {
+      "key": "svgdreamerpp",
+      "title": "SVGDreamer++: Advancing Editability and Diversity in Text-Guided SVG Generation",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimization Objectives",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://doi.org/10.1109/tpami.2025.3547889",
+      "venue_as_recorded": "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    },
+    {
+      "key": "svgeditbenchv2",
+      "title": "SVGEditBench V2: A Benchmark for Instruction-based SVG Editing",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "table/benchmark.tex"
+      ],
+      "method_facets": [],
+      "url": "https://doi.org/10.48550/arxiv.2502.19453",
+      "venue_as_recorded": "ArXiv.org"
+    },
+    {
+      "key": "svgen",
+      "title": "SVGen: Interpretable Vector Graphics Generation with Large Language Models",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "table/dataset.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Training Strategies"
+      ],
+      "url": "https://doi.org/10.1145/3746027.3755011",
+      "venue_as_recorded": "Proceedings of the 33rd ACM International Conference on Multimedia"
+    },
+    {
+      "key": "svgenius",
+      "title": "SVGenius: Benchmarking LLMs in SVG Understanding, Editing and Generation",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "table/benchmark.tex"
+      ],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/2506.03139",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "svgthinker",
+      "title": "SVGThinker: Instruction-Aligned and Reasoning-Driven Text-to-SVG Generation",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Training Strategies"
+      ],
+      "url": "https://doi.org/10.1145/3746027.3755392",
+      "venue_as_recorded": "Proceedings of the 33rd ACM International Conference on Multimedia"
+    },
+    {
+      "key": "swiftsketch",
+      "title": "SwiftSketch: A Diffusion Model for Image-to-Vector Sketch Generation",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones"
+      ],
+      "url": "https://doi.org/10.1145/3721238.3730612",
+      "venue_as_recorded": "ACM SIGGRAPH 2025 Conference Papers"
+    },
+    {
+      "key": "unisvg",
+      "title": "UniSVG: A Unified Dataset for Vector Graphic Understanding and Generation with Multimodal Large Language Models",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "table/dataset.tex"
+      ],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/2508.07766",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "vectorpainter",
+      "title": "VectorPainter: Advanced Stylized Vector Graphics Synthesis Using Stroke-Style Priors",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://doi.org/10.1109/icme59968.2025.11210204",
+      "venue_as_recorded": "2025 IEEE International Conference on Multimedia and Expo (ICME)"
+    },
+    {
+      "key": "vectorweaver",
+      "title": "VectorWeaver: Transformers-Based Diffusion Model for Vector Graphics Generation",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones"
+      ],
+      "url": "https://doi.org/10.5220/0013185100003912",
+      "venue_as_recorded": "Proceedings of the 20th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications -- Volume 2: VISAPP"
+    },
+    {
+      "key": "vhector",
+      "title": "vHector and HeisenVec: Scalable Vector Graphics Generation Through Large Language Models",
+      "year": "2025",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/dataset.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: SVG Representation and Tokenization",
+        "Generative-model-based: Training Strategies"
+      ],
+      "url": "https://openreview.net/forum?id=diYaFg8pqm",
+      "venue_as_recorded": "Advances in Neural Information Processing Systems 38"
+    },
+    {
+      "key": "autofigure-edit",
+      "title": "AutoFigure-Edit: Generating Editable Scientific Illustration",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/2603.06674",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "duetsvg",
+      "title": "DuetSVG: Unified Multimodal SVG Generation with Internal Visual Guidance",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones"
+      ],
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_DuetSVG_Unified_Multimodal_SVG_Generation_with_Internal_Visual_Guidance_CVPR_2026_paper.html",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "hivg",
+      "title": "Hierarchical SVG Tokenization: Learning Compact Visual Programs for Scalable Vector Graphics Modeling",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: SVG Representation and Tokenization",
+        "Generative-model-based: Training Strategies"
+      ],
+      "url": "https://arxiv.org/abs/2604.05072",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "internsvg",
+      "title": "InternSVG: Towards Unified SVG Tasks with Multimodal Large Language Models",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/dataset.tex",
+        "table/benchmark.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones",
+        "Generative-model-based: SVG Representation and Tokenization",
+        "Generative-model-based: Training Strategies"
+      ],
+      "url": "https://openreview.net/forum?id=YxqnNNs3sf",
+      "venue_as_recorded": "International Conference on Learning Representations"
+    },
+    {
+      "key": "livesvg",
+      "title": "LiveSVG: Zero-Shot SVG Animation via Video Generation",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimization Granularity",
+        "Optimization-based: Optimized Representations"
+      ],
+      "url": "https://arxiv.org/abs/2605.30174",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "lottiegpt",
+      "title": "LottieGPT: Tokenizing Vector Animation for Autoregressive Generation",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [],
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_LottieGPT_Tokenizing_Vector_Animation_for_Autoregressive_Generation_CVPR_2026_paper.html",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+    },
+    {
+      "key": "omnilottie",
+      "title": "OmniLottie: Generating Vector Animations via Parameterized Lottie Tokens",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [],
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_OmniLottie_Generating_Vector_Animations_via_Parameterized_Lottie_Tokens_CVPR_2026_paper.html",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+    },
+    {
+      "key": "reason-svg",
+      "title": "Reason-SVG: Enhancing Structured Reasoning for Vector Graphics Generation with Reinforcement Learning",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "figures/taxonomy_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Training Strategies"
+      ],
+      "url": "https://arxiv.org/abs/2505.24499",
+      "venue_as_recorded": "Accepted by CVPR 2026"
+    },
+    {
+      "key": "ctrl-s",
+      "title": "Reliable Reasoning in SVG-LLMs via Multi-Task Multi-Reward Reinforcement Learning",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "table/dataset.tex"
+      ],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/2603.16189",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "slider",
+      "title": "Semantic Document Derendering: SVG Reconstruction via Vision-Language Modeling",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/2511.13478",
+      "venue_as_recorded": "Proceedings of the AAAI Conference on Artificial Intelligence"
+    },
+    {
+      "key": "semlayer",
+      "title": "SemLayer: Semantic-aware Generative Segmentation and Layer Construction for Abstract Icons",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SemLayer_Semantic-aware_Generative_Segmentation_and_Layer_Construction_for_Abstract_Icons_CVPR_2026_paper.html",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "lvgm",
+      "title": "Stroke Modeling Enables Vectorized Character Generation with Large Vectorized Glyph Model",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones"
+      ],
+      "url": "https://openaccess.thecvf.com/content/WACV2026/html/Zhang_Stroke_Modeling_Enables_Vectorized_Character_Generation_with_Large_Vectorized_Glyph_WACV_2026_paper.html",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
+    },
+    {
+      "key": "svgauge",
+      "title": "SVGauge: Towards Human-Aligned Evaluation for SVG Generation",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "https://doi.org/10.1007/978-3-032-10185-3_15",
+      "venue_as_recorded": "Lecture Notes in Computer Science"
+    },
+    {
+      "key": "vanim",
+      "title": "VAnim: Rendering-Aware Sparse State Modeling for Structure-Preserving Vector Animation",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "table/structure_editability_main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex",
+        "table/structure_editability.tex",
+        "table/structure_editability_evidence.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones",
+        "Generative-model-based: SVG Representation and Tokenization",
+        "Generative-model-based: Training Strategies"
+      ],
+      "url": "https://arxiv.org/abs/2605.01517",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "vecglypher",
+      "title": "VecGlypher: Unified Vector Glyph Generation with Language Models",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones"
+      ],
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Huang_VecGlypher_Unified_Vector_Glyph_Generation_with_Language_Models_CVPR_2026_paper.html",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "zhou-etal-2026-vector",
+      "title": "Vector Calligrapher: Generating Scalable Vector Graphics via Structured Linguistic Supervision",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "table/dataset.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones"
+      ],
+      "url": "https://aclanthology.org/2026.acl-long.511/",
+      "venue_as_recorded": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+    },
+    {
+      "key": "vectorprism",
+      "title": "Vector Prism: Animating Vector Graphics by Stratifying Semantic Structure",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [],
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yun_Vector_Prism_Animating_Vector_Graphics_by_Stratifying_Semantic_Structure_CVPR_2026_paper.html",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "vectorark",
+      "title": "VectorArk: Learning Practical Image Vectorization with Rounded Polygon Representation",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex",
+        "figures/taxonomy_tree.tex",
+        "figures/application_tree.tex"
+      ],
+      "method_facets": [],
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Gehlaut_VectorArk_Learning_Practical_Image_Vectorization_with_Rounded_Polygon_Representation_CVPR_2026_paper.html",
+      "venue_as_recorded": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "vectorgym",
+      "title": "VectorGym: A Multitask Benchmark for SVG Code Generation, Sketching, and Editing",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "table/benchmark.tex"
+      ],
+      "method_facets": [],
+      "url": "https://doi.org/10.48550/arxiv.2603.29852",
+      "venue_as_recorded": "arXiv (Cornell University)"
+    },
+    {
+      "key": "wildsvg",
+      "title": "WildSVG: Towards Reliable SVG Generation Under Real-World Conditions",
+      "year": "2026",
+      "role": "SVG literature",
+      "cited": true,
+      "citation_locations": [
+        "table/benchmark.tex"
+      ],
+      "method_facets": [],
+      "url": "https://doi.org/10.48550/arxiv.2602.21416",
+      "venue_as_recorded": "arXiv (Cornell University)"
+    },
+    {
+      "key": "wang2004ssim",
+      "title": "Image Quality Assessment: From Error Visibility to Structural Similarity",
+      "year": "2004",
+      "role": "Supporting reference",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "",
+      "venue_as_recorded": "IEEE Transactions on Image Processing"
+    },
+    {
+      "key": "w3c-xml10",
+      "title": "Extensible Markup Language (XML) 1.0 (Fifth Edition)",
+      "year": "2008",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex"
+      ],
+      "method_facets": [],
+      "url": "https://www.w3.org/TR/xml/",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "w3c-svg11",
+      "title": "Scalable Vector Graphics (SVG) 1.1 (Second Edition)",
+      "year": "2011",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex",
+        "appendix.tex"
+      ],
+      "method_facets": [],
+      "url": "https://www.w3.org/TR/SVG11/",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "winnemoeller2012xdog",
+      "title": "XDoG: An eXtended Difference-of-Gaussians Compendium Including Advanced Image Stylization",
+      "year": "2012",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization"
+      ],
+      "url": "",
+      "venue_as_recorded": "Computers & Graphics"
+    },
+    {
+      "key": "kingma2014vae",
+      "title": "Auto-Encoding Variational Bayes",
+      "year": "2014",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones"
+      ],
+      "url": "https://arxiv.org/abs/1312.6114",
+      "venue_as_recorded": "International Conference on Learning Representations"
+    },
+    {
+      "key": "vaswani2017attention",
+      "title": "Attention Is All You Need",
+      "year": "2017",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones"
+      ],
+      "url": "https://arxiv.org/abs/1706.03762",
+      "venue_as_recorded": "Advances in Neural Information Processing Systems"
+    },
+    {
+      "key": "heusel2017fid",
+      "title": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",
+      "year": "2017",
+      "role": "Supporting reference",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "https://papers.nips.cc/paper/7240-gans-trained-by-a-two-time-scale-update-rule-converge-to-a-local-nash-equilibrium",
+      "venue_as_recorded": "Advances in Neural Information Processing Systems"
+    },
+    {
+      "key": "talebi2018nima",
+      "title": "NIMA: Neural Image Assessment",
+      "year": "2018",
+      "role": "Supporting reference",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "",
+      "venue_as_recorded": "IEEE Transactions on Image Processing"
+    },
+    {
+      "key": "w3c-svg2",
+      "title": "Scalable Vector Graphics (SVG) 2",
+      "year": "2018",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "appendix.tex"
+      ],
+      "method_facets": [],
+      "url": "https://www.w3.org/TR/SVG2/",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "zhang2018lpips",
+      "title": "The Unreasonable Effectiveness of Deep Features as a Perceptual Metric",
+      "year": "2018",
+      "role": "Supporting reference",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "",
+      "venue_as_recorded": "IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+    },
+    {
+      "key": "ho2020ddpm",
+      "title": "Denoising Diffusion Probabilistic Models",
+      "year": "2020",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Model Backbones",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://arxiv.org/abs/2006.11239",
+      "venue_as_recorded": "Advances in Neural Information Processing Systems"
+    },
+    {
+      "key": "brown2020gpt3",
+      "title": "Language Models are Few-Shot Learners",
+      "year": "2020",
+      "role": "Supporting reference",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/2005.14165",
+      "venue_as_recorded": "Advances in Neural Information Processing Systems"
+    },
+    {
+      "key": "hessel2021clipscore",
+      "title": "CLIPScore: A Reference-free Evaluation Metric for Image Captioning",
+      "year": "2021",
+      "role": "Supporting reference",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "",
+      "venue_as_recorded": "Conference on Empirical Methods in Natural Language Processing"
+    },
+    {
+      "key": "radford2021clip",
+      "title": "Learning Transferable Visual Models From Natural Language Supervision",
+      "year": "2021",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://arxiv.org/abs/2103.00020",
+      "venue_as_recorded": "International Conference on Machine Learning"
+    },
+    {
+      "key": "rombach2022ldm",
+      "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "year": "2022",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization",
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://arxiv.org/abs/2112.10752",
+      "venue_as_recorded": "IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+    },
+    {
+      "key": "zhang2023controlnet",
+      "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+      "year": "2023",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization"
+      ],
+      "url": "https://arxiv.org/abs/2302.05543",
+      "venue_as_recorded": "IEEE/CVF International Conference on Computer Vision"
+    },
+    {
+      "key": "oquab2023dinov2",
+      "title": "DINOv2: Learning Robust Visual Features without Supervision",
+      "year": "2023",
+      "role": "Supporting reference",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/2304.07193",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "poole2023dreamfusion",
+      "title": "DreamFusion: Text-to-3D Using 2D Diffusion",
+      "year": "2023",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://arxiv.org/abs/2209.14988",
+      "venue_as_recorded": "International Conference on Learning Representations"
+    },
+    {
+      "key": "liu2023groundingdino",
+      "title": "Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection",
+      "year": "2023",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization"
+      ],
+      "url": "https://arxiv.org/abs/2303.05499",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "wu2023hpsv2",
+      "title": "Human Preference Score v2: A Solid Benchmark for Evaluating Human Preferences of Text-to-Image Synthesis",
+      "year": "2023",
+      "role": "Supporting reference",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/2306.09341",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "wu2023hps",
+      "title": "Human Preference Score: Better Aligning Text-to-Image Models with Human Preference",
+      "year": "2023",
+      "role": "Supporting reference",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/2303.14420",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "wang2023prolificdreamer",
+      "title": "ProlificDreamer: High-Fidelity and Diverse Text-to-3D Generation with Variational Score Distillation",
+      "year": "2023",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Optimization Objectives"
+      ],
+      "url": "https://arxiv.org/abs/2305.16213",
+      "venue_as_recorded": "Advances in Neural Information Processing Systems"
+    },
+    {
+      "key": "kirillov2023sam",
+      "title": "Segment Anything",
+      "year": "2023",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [
+        "Optimization-based: Initialization"
+      ],
+      "url": "https://arxiv.org/abs/2304.02643",
+      "venue_as_recorded": "IEEE/CVF International Conference on Computer Vision"
+    },
+    {
+      "key": "liu2023llava",
+      "title": "Visual Instruction Tuning",
+      "year": "2023",
+      "role": "Supporting reference",
+      "cited": false,
+      "citation_locations": [],
+      "method_facets": [],
+      "url": "https://arxiv.org/abs/2304.08485",
+      "venue_as_recorded": "Advances in Neural Information Processing Systems"
+    },
+    {
+      "key": "shao2024deepseekmath",
+      "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+      "year": "2024",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [
+        "Generative-model-based: Training Strategies"
+      ],
+      "url": "https://arxiv.org/abs/2402.03300",
+      "venue_as_recorded": ""
+    },
+    {
+      "key": "mmrag-survey",
+      "title": "A comprehensive survey on multimodal RAG: all combinations of modalities as input and output",
+      "year": "2025",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [],
+      "url": "",
+      "venue_as_recorded": "Authorea Preprints"
+    },
+    {
+      "key": "agent-survey",
+      "title": "Large language model agent: A survey on methodology, applications and challenges",
+      "year": "2025",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [],
+      "url": "",
+      "venue_as_recorded": "arXiv preprint arXiv:2503.21460"
+    },
+    {
+      "key": "ntl-loss",
+      "title": "Regress, Don't Guess-A Regression-like Loss on Number Tokens for Language Models",
+      "year": "2025",
+      "role": "Supporting reference",
+      "cited": true,
+      "citation_locations": [
+        "main.tex"
+      ],
+      "method_facets": [],
+      "url": "https://ibm.biz/ntl-main",
+      "venue_as_recorded": "Proc. of the 42nd International Conference on Machine Learning (ICML)"
+    }
+  ]
+}
