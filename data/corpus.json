@@ -5,7 +5,7 @@
   "corpus_definition": "83 distinct retained SVG-related and contextual works; primary contribution types are mutually exclusive, secondary contributions overlap.",
   "version_policy": "Capability/type coding uses linked versions inspected on 2026-10-10, including later revisions of pre-cutoff works. Publication/citation metadata are also as of 2026-10-10; this does not extend the literature-search cutoff.",
   "secondary_tag_policy": "Explicit additional contributions only; ordinary baselines, standard metrics and unreleased training-data collection are not automatically additional contributions.",
-  "protocol": "../PAPERS.md",
+  "protocol": "../README.md#survey-scope-and-paper-inventory",
   "records": [
     {
       "key": "Sun2007ImageVectorizationOptimized",
