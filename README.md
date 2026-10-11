@@ -36,12 +36,10 @@ The two principal families are defined by how the output is obtained: per-instan
 | Generative models | Model backbones | VAEs, autoregressive models, diffusion models, LLMs and multimodal LLMs. |
 | Generative models | Training strategies | Vector supervision, rendered-image supervision, instruction tuning and reinforcement learning. |
 
-<details>
-<summary>View the taxonomy figure</summary>
+**Taxonomy figure**
 
 ![Method taxonomy](assets/taxonomy-current.png)
 
-</details>
 
 Paper titles and Paper badges link to primary sources. Venue badges show the verified publication venue, or arXiv for preprints. Code badges identify available implementations; Repository badges identify project repositories without a verified implementation release. Data, models and demos are labeled separately.
 
@@ -159,8 +157,7 @@ The comparison uses six columns, with structure and editability in the same tabl
 
 The complete table covers 74 method or system contributions, including six contextual entries. A path budget or preprocessing step is not a quality guarantee, and preserving fixed source is different from preserving every rendered pixel.
 
-<details>
-<summary>Expand the complete 74-entry comparison</summary>
+**Complete 74-entry comparison**
 
 | Method (input) | Semantic units | Organization | Compactness | Edit operations | Non-target preservation |
 | --- | --- | --- | --- | --- | --- |
@@ -239,7 +236,6 @@ The complete table covers 74 method or system contributions, including six conte
 | [LottieGPT](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_LottieGPT_Tokenizing_Vector_Animation_for_Autoregressive_Generation_CVPR_2026_paper.html) (T) | N/A | N/A | N/A | N/A | N/A |
 | [OmniLottie](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_OmniLottie_Generating_Vector_Animations_via_Parameterized_Lottie_Tokens_CVPR_2026_paper.html) (T/I/V) | N/A | N/A | N/A | N/A | N/A |
 
-</details>
 
 <p align="right"><a href="#contents">↑ Contents</a></p>
 
@@ -295,8 +291,7 @@ Dataset names link to their introducing papers. Release links lead to the availa
 
 Benchmark scores depend on input sets, renderers, preprocessing and output restrictions. Compare results within matched protocols.
 
-<details>
-<summary>Selected reported benchmark results</summary>
+**Selected reported benchmark results**
 
 Source-reported results from [StarVector](https://arxiv.org/abs/2312.11556) and [InternSVG](https://arxiv.org/abs/2510.11341), under their respective SVG-Stack and SArena protocols. These are not newly reproduced experiments or a unified leaderboard.
 
@@ -336,7 +331,6 @@ Source-reported results from [StarVector](https://arxiv.org/abs/2312.11556) and 
 | OmniSVG 3B | 0.894 | 0.756 | 0.186 | 12.669 | 2.4k |
 | InternSVG 8B | 0.949 | 0.811 | 0.127 | 18.226 | 1.3k |
 
-</details>
 
 <p align="right"><a href="#contents">↑ Contents</a></p>
 
@@ -385,14 +379,17 @@ Gradient meshes and diffusion curves provide context for smooth vectorization. F
 
 This inventory contains **83 distinct SVG-related and contextual works**: 68 method papers, two systems, two datasets, seven benchmarks, two surveys and two capability analyses. Each work has one primary type; secondary contributions and taxonomy facets can overlap. The README therefore lists some works in more than one place.
 
-**Search and inclusion.** We searched Google Scholar and arXiv for work available up to July 26, 2026, combining “SVG/vector graphics” with generation, synthesis, vectorization, editing, understanding and benchmark/evaluation, and traced references and citations. We include directly relevant methods, systems, data, evaluation and surveys; related vector representations are marked as context. General raster-image or 3D work without a direct SVG connection is outside this collection. Preprint and published versions count once, with verified published metadata preferred. The 83 is the retained collection size, not a search-hit count; original query-level retrieval and screening totals were not recorded.
+**Search scope.** We searched Google Scholar and arXiv for work available up to July 26, 2026, combining “SVG/vector graphics” with generation, synthesis, vectorization, editing, understanding and benchmark/evaluation, and traced references and citations.
+
+**Inclusion and exclusion.** We include methods, systems, datasets, benchmarks, analyses, and surveys directly relevant to SVG generation, reconstruction, editing, understanding, or evaluation. Both peer-reviewed papers and preprints are eligible when their task and contribution are described sufficiently for scope assessment and classification. Related vector representations are retained as explicitly identified context. General raster-image generation, 3D-vector work, and visual programming without a direct SVG connection are outside the core scope. A lack of reported structure or editability evidence is not an exclusion criterion. Preprints and published versions of the same work count once, with the published version preferred. Publication status and citation counts guide only representative display selection, not corpus eligibility.
+
+**Coverage and records.** The 83 is the retained collection size, not a search-hit count; original query-level retrieval and screening totals were not recorded. This is a scoped synthesis rather than an exhaustive census.
 
 **Comparison coverage.** The 74 comparison entries comprise 70 primary method/system works and four secondary method contributions (SVG-LLM, vHector, SIT and Gym RL). Six entries use N/A for SVG-specific output properties: gradient meshes, diffusion curves, raster FIGR, SIT understanding and two Lottie models. NR marks missing evidence, not proven absence of a capability.
 
 **Main-table selection.** One SVG-output work is chosen from each of 15 technical directions. Within a direction, full archival conference/journal papers precede archival workshop/demo/short papers, then preprints or unverified publication records. Identity-verified OpenAlex citations per year break ties, followed by citation count, earlier indexed date and key. If any candidate lacks a verified count/date, that entire direction uses publication status, earlier indexed date (year fallback), then key. Citation age is floored at one year. These are visibility proxies, not quality scores; capability cells do not determine selection.
 
-<details>
-<summary>The 15 coverage directions and selected examples</summary>
+**The 15 coverage directions and selected examples**
 
 | Direction | Selected example |
 | --- | --- |
@@ -412,7 +409,6 @@ This inventory contains **83 distinct SVG-related and contextual works**: 68 met
 | Instruction-based editing of existing SVG content | [Chat2SVG](https://doi.org/10.1109/CVPR52734.2025.02206) |
 | Vector animation | [AniClipart](https://doi.org/10.1007/s11263-024-02306-1) |
 
-</details>
 
 ### Paper inventory
 
