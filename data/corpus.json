@@ -2,10 +2,10 @@
   "schema_version": 1,
   "snapshot_date": "2026-10-10",
   "declared_search_cutoff": "2026-07-26",
-  "corpus_definition": "83 actively cited SVG-related/contextual bibliography entries in the October manuscript; distinct keys/contributions after title/DOI identity check, not raw search records. No duplicate contribution was found among these 83 keys; published aliases stay under their existing key. The earlier August catalogue is a different set.",
+  "corpus_definition": "83 distinct retained SVG-related and contextual works; primary contribution types are mutually exclusive, secondary contributions overlap.",
   "version_policy": "Capability/type coding uses linked versions inspected on 2026-10-10, including later revisions of pre-cutoff works. Publication/citation metadata are also as of 2026-10-10; this does not extend the literature-search cutoff.",
   "secondary_tag_policy": "Explicit additional contributions only; ordinary baselines, standard metrics and unreleased training-data collection are not automatically additional contributions.",
-  "protocol": "audit-protocol.md",
+  "protocol": "../PAPERS.md",
   "records": [
     {
       "key": "Sun2007ImageVectorizationOptimized",
@@ -1228,8 +1228,8 @@
       "source_text_sha256": "4da5f6865a4a2ffd4e6d8e20e5dafe2f0ca37a52c1f5d5f7f06ffecc0e551425",
       "publication": {
         "rank": 2,
-        "venue": "ACM TOG 2025",
-        "evidence_url": "https://doi.org/10.1137/24m1692551",
+        "venue": "SIAM Journal on Imaging Sciences",
+        "evidence_url": "https://epubs.siam.org/doi/abs/10.1137/24M1692551",
         "year": 2025,
         "verification": "Publisher-registered Crossref metadata with matching title/DOI"
       },
