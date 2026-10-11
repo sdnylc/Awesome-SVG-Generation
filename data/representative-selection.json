@@ -1,5 +1,5 @@
 {
-  "protocol": "audit-protocol.md",
+  "protocol": "../PAPERS.md",
   "snapshot_date": "2026-10-10",
   "selection_unit": "One work per predeclared primary display lens",
   "selected_keys": [
@@ -121,8 +121,8 @@
           "name": "Depth-aware vectorization",
           "rank": 3,
           "publication_rank": 2,
-          "publication_venue": "ACM TOG 2025",
-          "publication_source": "https://doi.org/10.1137/24m1692551",
+          "publication_venue": "SIAM Journal on Imaging Sciences",
+          "publication_source": "https://epubs.siam.org/doi/abs/10.1137/24M1692551",
           "citations": 2,
           "record_date": "2025-04-21",
           "citations_per_year": 1.3603351955307261,

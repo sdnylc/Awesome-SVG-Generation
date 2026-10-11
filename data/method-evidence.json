@@ -3,7 +3,7 @@
   "checked_on": "2026-10-10",
   "declared_search_cutoff": "2026-07-26",
   "scope": "All 74 method/system contributions identified in the fixed 83-work cited corpus: 68 SVG-output entries (including secondary methods in analysis/benchmark papers) plus six contextual methods whose SVG columns are inapplicable. This is corpus-complete, not a claim of field completeness.",
-  "selection": "Fifteen display lenses and deterministic publication/citation rules are documented in ../literature/audit-protocol.md. Every eligible candidate and its ranking are in ../literature/representative-selection.json; no capability score is used to select rows.",
+  "selection": "The 15 coverage directions and selection rules are described in ../PAPERS.md. Complete candidate rankings are in representative-selection.json; capability scores do not determine selection.",
   "source_policy": "Original paper full texts checked for the five coded aspects; section/figure identifiers refer to the linked version as accessed. Evidence is a reading audit, not rerun experiments or independently validated source-code behavior. Source text hashes identify local extraction snapshots; copyrighted source dumps are not redistributed.",
   "codes": {
     "M": "Reported representation or mechanism",
