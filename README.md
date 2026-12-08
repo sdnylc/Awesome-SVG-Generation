@@ -1,17 +1,21 @@
-# Awesome SVG Generation
+<p align="center"><img src="assets/header.svg" alt="" width="960"></p>
 
-![Papers](assets/badges/papers-83.svg) ![Compared methods](assets/badges/compared-methods-74.svg) ![Datasets](assets/badges/datasets-13.svg)
+<h1 align="center">Awesome SVG Generation</h1>
 
-A companion to **Towards Structured and Editable SVG Generation: A Survey**, organizing research by how SVGs are produced and how their source structure supports editing.
+<p align="center"><img alt="Papers" src="assets/badges/papers-83.svg"> <img alt="Compared methods" src="assets/badges/compared-methods-74.svg"> <img alt="Datasets" src="assets/badges/datasets-13.svg"></p>
+
+<p align="center">A companion to <strong>Towards Structured and Editable SVG Generation: A Survey</strong>, organizing research by how SVGs are produced and how their source structure supports editing.</p>
 
 ## Contents
 
-| 🧭 Research map | 🔬 Methods and comparison | 📚 Resources and scope |
-| :--- | :--- | :--- |
-| [Overview](#overview) | [Optimization-based methods](#optimization-based-methods) | [Datasets](#datasets) |
-| [Taxonomy](#taxonomy) | [Generative-model-based methods](#generative-model-based-methods) | [Benchmarks and evaluation](#benchmarks-and-evaluation) |
-| [Applications](#applications) | [Hybrid methods](#hybrid-methods) | [Related representations and surveys](#related-representations-and-surveys) |
-| [Open questions](#open-questions) | [Structure and editability comparison](#structure-and-editability-comparison) | [Survey scope and paper inventory](#survey-scope-and-paper-inventory) |
+**🧭 Research map**<br>
+[Overview](#overview) · [Taxonomy](#taxonomy) · [Applications](#applications) · [Open questions](#open-questions)
+
+**🔬 Methods and comparison**<br>
+[Optimization-based methods](#optimization-based-methods) · [Generative-model-based methods](#generative-model-based-methods) · [Hybrid methods](#hybrid-methods) · [Structure and editability comparison](#structure-and-editability-comparison)
+
+**📚 Resources and scope**<br>
+[Datasets](#datasets) · [Benchmarks and evaluation](#benchmarks-and-evaluation) · [Related representations and surveys](#related-representations-and-surveys) · [Survey scope and paper inventory](#survey-scope-and-paper-inventory)
 
 ## Overview
 
