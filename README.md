@@ -42,7 +42,7 @@ Methods are organized into three top-level families by how vector geometry is ob
 <details>
 <summary>View the taxonomy figure</summary>
 
-![Method taxonomy](assets/taxonomy-current.png)
+![Method taxonomy](assets/svg-method-taxonomy.png)
 
 </details>
 
