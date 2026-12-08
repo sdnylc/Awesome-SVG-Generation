@@ -2,7 +2,7 @@
 
 <h1 align="center">Awesome SVG Generation</h1>
 
-<p align="center"><img alt="Papers" src="assets/badges/papers-83.svg"> <img alt="Compared methods" src="assets/badges/compared-methods-74.svg"> <img alt="Datasets" src="assets/badges/datasets-13.svg"></p>
+<p align="center"><img alt="Papers" src="assets/badges/papers-83.svg"> <img alt="Compared methods" src="assets/badges/compared-methods-68.svg"> <img alt="Datasets" src="assets/badges/datasets-13.svg"></p>
 
 <p align="center">A companion to <strong>Towards Structured and Editable SVG Generation: A Survey</strong>, organizing research by how SVGs are produced and how their source structure supports editing.</p>
 
@@ -31,11 +31,10 @@ Methods are organized into three top-level families by how vector geometry is ob
 
 | Family | Facet | What the survey examines |
 | --- | --- | --- |
-| Optimization | Optimized representations | Paths and strokes, smooth geometric representations, neural or latent parameterizations. |
-| Optimization | Initialization | Random starts, image-derived geometry, semantic or generative priors. |
-| Optimization | Granularity | Joint fitting, path-wise updates, layers and semantic components. |
-| Optimization | Objectives | Reconstruction, text–image alignment, diffusion guidance and geometric or structural constraints. |
-| Optimization | Schedule | Progressive construction, coarse-to-fine fitting and staged refinement. |
+| Optimization | Optimized representations | Differentiable SVG paths and strokes, and latent or implicit parameterizations. |
+| Optimization | Initialization | Geometric cues, residual-guided progressive placement, and semantic priors. |
+| Optimization | Optimization objectives | Reconstruction, semantic alignment, generative diffusion priors, and structure-aware constraints. |
+| Optimization | Optimization granularity | Instance-level fitting, coarse-to-fine refinement, and structure-wise optimization. |
 | Generative models | Representation and tokenization | Explicit commands, hierarchical components, discrete or continuous latents, and native SVG code. |
 | Generative models | Model backbones | VAEs, autoregressive models, diffusion models, LLMs and multimodal LLMs. |
 | Generative models | Training strategies | Vector supervision, rendered-image supervision, instruction tuning and reinforcement learning. |
@@ -159,12 +158,12 @@ The comparison uses six columns, with structure and editability in the same tabl
 | Edit operations | Editability | Concrete geometry, style, object or animation edits to existing source content. |
 | Non-target preservation | Editability | Evidence that untargeted source or visual content is protected during an edit. |
 
-**Evidence notation:** M = reported mechanism; D = qualitative demonstration; Q = relevant quantitative evaluation. These denote evidence types, not scores. NR = not established in the inspected work; N/A = inapplicable to SVG output. G/S/O/A = geometry/style/object/animation edits. Inputs I/T/S/A/V = image/text/SVG/audio/video; class = glyph label; none = unconditional; program = symbolic graphics input.
+**Evidence notation:** M = reported mechanism; D = qualitative demonstration; Q = relevant quantitative evaluation. These denote evidence types, not scores. NR = not established in the inspected work. G/S/O/A = geometry/style/object/animation edits. Inputs I/T/S/A/V = image/text/SVG/audio/video; class = glyph label; none = unconditional.
 
-The survey paper compares the 68 SVG-output entries (25 optimization-based, 40 generative-model-based, and 3 hybrid); this repository table retains all 74 method or system contributions by also including six non-SVG contextual entries (marked N/A). A path budget or preprocessing step is not a quality guarantee, and preserving fixed source is different from preserving every rendered pixel.
+The survey paper and table below compare all 68 SVG-output entries (25 optimization-based, 40 generative-model-based, and 3 hybrid). Six additional non-SVG contextual works (gradient meshes, diffusion curves, raster FIGR, SIT understanding, and two Lottie models) are listed under Related representations and surveys rather than scored in the SVG comparison. A path budget or preprocessing step is not a quality guarantee, and preserving fixed source is different from preserving every rendered pixel.
 
 <details>
-<summary>Expand the complete 74-entry comparison</summary>
+<summary>Expand the complete 68-entry SVG method comparison</summary>
 
 | Method (input) | Semantic units | Organization | Compactness | Edit operations | Non-target preservation |
 | --- | --- | --- | --- | --- | --- |
@@ -179,7 +178,7 @@ The survey paper compares the 68 SVG-output entries (25 optimization-based, 40 g
 | [DiffSketcher](https://doi.org/10.52202/075280-0698) (T) | NR | Strokes | Stroke budget [M] | NR | NR |
 | [VectorFusion](https://doi.org/10.1109/cvpr52729.2023.00190) (T) | NR | Paths | Budget [M] | NR | NR |
 | [VectorTalker](https://doi.org/10.48550/arxiv.2312.11568) (I+A) | Facial regions [M] | Layers [M] | NR | G,A [D] | Local support [M] |
-| [Word-as-Image](https://doi.org/10.1145/3592123) (S+T) | Letters [M] | Glyph paths | Point budget [M] | G [D] | Other letters [M] |
+| [Word-As-Image](https://doi.org/10.1145/3592123) (S+T) | Letters [M] | Glyph paths | Point budget [M] | G [D] | Other letters [M] |
 | [SGLIVE](https://doi.org/10.1007/978-3-031-72684-2_10) (I) | NR | Gradient layers [M] | Budget [M] | NR | NR |
 | [SVGDreamer](https://doi.org/10.1109/cvpr52733.2024.00435) (T) | Objects [M] | Path sets [M] | Budget [M] | O [D] | NR |
 | [T2V-NPR](https://doi.org/10.1145/3658204) (T/I/S) | Path semantics [Q] | Layers [M] | Path budget [Q] | A [D] | NR |
@@ -236,12 +235,6 @@ The survey paper compares the 68 SVG-output entries (25 optimization-based, 40 g
 | [DeepVecFont](https://doi.org/10.1145/3478513.3480488) (I+S+class) | NR | Commands | Commands [Q] | G,S [D] | NR |
 | [SuperSVG](https://doi.org/10.1109/cvpr52733.2024.02351) (I) | NR | Paths | Path budget [Q] | NR | NR |
 | [Chat2SVG](https://doi.org/10.1109/CVPR52734.2025.02206) (T/S) | Objects [M] | Labeled paths [M] | NR | G,S,O [D] | Frozen shapes [M] |
-| [Gradient meshes](https://doi.org/10.1145/1275808.1276391) (I) | N/A | N/A | N/A | N/A | N/A |
-| [Hierarchical diffusion curves](https://doi.org/10.1145/2661229.2661275) (I) | N/A | N/A | N/A | N/A | N/A |
-| [FIGR](https://arxiv.org/abs/1901.02199) (I) | N/A | N/A | N/A | N/A | N/A |
-| [SGP-Bench / SIT](https://arxiv.org/abs/2408.08313) (program) | N/A | N/A | N/A | N/A | N/A |
-| [LottieGPT](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_LottieGPT_Tokenizing_Vector_Animation_for_Autoregressive_Generation_CVPR_2026_paper.html) (T) | N/A | N/A | N/A | N/A | N/A |
-| [OmniLottie](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_OmniLottie_Generating_Vector_Animations_via_Parameterized_Lottie_Tokens_CVPR_2026_paper.html) (T/I/V) | N/A | N/A | N/A | N/A | N/A |
 
 </details>
 
@@ -348,7 +341,7 @@ Source-reported results from [StarVector](https://arxiv.org/abs/2312.11556) and 
 
 | Application | Source-level requirements | Examples |
 | --- | --- | --- |
-| Fonts and typography | Consistent glyph contours, stroke structure, style and legibility | [DeepVecFont](https://doi.org/10.1145/3478513.3480488), [VecFusion](https://doi.org/10.1109/cvpr52733.2024.00759), [Word-as-Image](https://doi.org/10.1145/3592123), [LVGM](https://openaccess.thecvf.com/content/WACV2026/html/Zhang_Stroke_Modeling_Enables_Vectorized_Character_Generation_with_Large_Vectorized_Glyph_WACV_2026_paper.html), [VecGlypher](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_VecGlypher_Unified_Vector_Glyph_Generation_with_Language_Models_CVPR_2026_paper.html), [Vector Calligrapher](https://aclanthology.org/2026.acl-long.511/) |
+| Fonts and typography | Consistent glyph contours, stroke structure, style and legibility | [DeepVecFont](https://doi.org/10.1145/3478513.3480488), [VecFusion](https://doi.org/10.1109/cvpr52733.2024.00759), [Word-As-Image](https://doi.org/10.1145/3592123), [LVGM](https://openaccess.thecvf.com/content/WACV2026/html/Zhang_Stroke_Modeling_Enables_Vectorized_Character_Generation_with_Large_Vectorized_Glyph_WACV_2026_paper.html), [VecGlypher](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_VecGlypher_Unified_Vector_Glyph_Generation_with_Language_Models_CVPR_2026_paper.html), [Vector Calligrapher](https://aclanthology.org/2026.acl-long.511/) |
 | Icons and illustrations | Separable objects, layers, compact geometry and reusable components | [IconShop](https://doi.org/10.1145/3618364), [SVGDreamer](https://doi.org/10.1109/cvpr52733.2024.00435), [OmniSVG](https://doi.org/10.52202/085713-3791), [LayerTracer](https://openaccess.thecvf.com/content/ICCV2025/html/Song_LayerTracer_Cognitive-Aligned_Layered_SVG_Synthesis_via_Diffusion_Transformer_ICCV_2025_paper.html), [SemLayer](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SemLayer_Semantic-aware_Generative_Segmentation_and_Layer_Construction_for_Abstract_Icons_CVPR_2026_paper.html), [VectorArk](https://openaccess.thecvf.com/content/CVPR2026/html/Gehlaut_VectorArk_Learning_Practical_Image_Vectorization_with_Rounded_Polygon_Representation_CVPR_2026_paper.html) |
 | Sketching and abstraction | Controllable strokes and detail while retaining recognizable content | [CLIPDraw](https://doi.org/10.52202/068431-0376), [CLIPasso](https://doi.org/10.1145/3528223.3530068), [CLIPascene](https://doi.org/10.1109/iccv51070.2023.00383), [DiffSketcher](https://doi.org/10.52202/075280-0698), [SwiftSketch](https://doi.org/10.1145/3721238.3730612) |
 | Scientific diagrams | Explicit entities, relations, labels and editable layouts | [DiagrammerGPT](https://openreview.net/forum?id=NV8yRJRET1), [Math-diagram pipeline](https://doi.org/10.1007/978-3-031-98459-4_24), [AutoFigure-Edit](https://aclanthology.org/2026.acl-demo.6/) |
@@ -391,7 +384,7 @@ This inventory contains **83 distinct SVG-related and contextual works**: 68 met
 
 **Search and inclusion.** We searched Google Scholar and arXiv for work available up to July 26, 2026, combining “SVG/vector graphics” with generation, synthesis, vectorization, editing, understanding and benchmark/evaluation, and traced references and citations. We include directly relevant methods, systems, data, evaluation and surveys; related vector representations are marked as context. General raster-image or 3D work without a direct SVG connection is outside this collection. Preprint and published versions count once, with verified published metadata preferred. The 83 is the retained collection size, not a search-hit count; original query-level retrieval and screening totals were not recorded.
 
-**Comparison coverage.** The 74 comparison entries comprise 70 primary method/system works and four secondary method contributions (SVG-LLM, vHector, SIT and Gym RL). Six entries use N/A for SVG-specific output properties: gradient meshes, diffusion curves, raster FIGR, SIT understanding and two Lottie models. NR marks missing evidence, not proven absence of a capability.
+**Comparison coverage.** The 68 SVG-output comparison entries comprise 63 primary method papers, two systems, and three works contributing a secondary SVG method (SVG-LLM, vHector, and Gym RL). Six additional non-SVG contextual works (gradient meshes, diffusion curves, raster FIGR, SIT understanding, and two Lottie models) are listed under Related representations and surveys rather than included in the SVG comparison ledger. NR marks missing evidence, not proven absence of a capability.
 
 **Main-table selection.** Table 1 in the paper combines 15 direction-representative SVG-output works (one from each of 15 technical directions) with four additional works (SVGDreamer++, InternSVG, SemLayer, and VAnim) illustrating semantic decomposition, evaluated editing, and persistent identities. Within each direction, full archival conference/journal papers precede archival workshop/demo/short papers, then preprints or unverified publication records. Identity-verified OpenAlex citations per year break ties, followed by citation count, earlier indexed date and key. If any candidate lacks a verified count/date, that entire direction uses publication status, earlier indexed date (year fallback), then key. Citation age is floored at one year. These are visibility proxies, not quality scores; capability cells do not determine selection.
 
@@ -406,7 +399,7 @@ This inventory contains **83 distinct SVG-related and contextual works**: 68 met
 | Text-driven stroke/sketch optimization | [CLIPDraw](https://doi.org/10.52202/068431-0376) |
 | Text-driven filled-path optimization | [VectorFusion](https://doi.org/10.1109/cvpr52729.2023.00190) |
 | Reference-style vector generation | [StyleCLIPDraw](https://www.ijcai.org/proceedings/2022/688) |
-| Font and glyph generation | [Word-as-Image](https://doi.org/10.1145/3592123) |
+| Font and glyph generation | [Word-As-Image](https://doi.org/10.1145/3592123) |
 | VAE / latent reconstruction of general graphics | [Im2Vec](https://doi.org/10.1109/cvpr46437.2021.00726) |
 | Vector-native diffusion generation | [SwiftSketch](https://doi.org/10.1145/3721238.3730612) |
 | Autoregressive path-command generation | [IconShop](https://doi.org/10.1145/3618364) |
@@ -432,7 +425,7 @@ O = optimization facets; G = generative-model facets. An application/context ass
 | 06 | [FIGR: Few-Shot Image Generation with Reptile](https://arxiv.org/abs/1901.02199) | Method / Dataset | Context; Raster image |
 | 07 | [DeepSVG: A Hierarchical Generative Network for Vector Graphics Animation](https://proceedings.neurips.cc/paper/2020/hash/bcf9d6bd14a2095866ce8c950b702341-Abstract.html) | Method / Dataset | G: backbone; G: representation/tokenization |
 | 08 | [Differentiable vector graphics rasterization for editing and learning](https://doi.org/10.1145/3414685.3417871) | Method | O: representation |
-| 09 | [DeepVecFont: Synthesizing High-quality Vector Fonts via Dual-modality Learning](https://doi.org/10.1145/3478513.3480488) | Method | G: backbone; G: representation/tokenization |
+| 09 | [DeepVecFont: Synthesizing High-quality Vector Fonts via Dual-modality Learning](https://doi.org/10.1145/3478513.3480488) | Method | Hybrid; SVG |
 | 10 | [Im2Vec: Synthesizing Vector Graphics without Vector Supervision](https://doi.org/10.1109/cvpr46437.2021.00726) | Method | G: backbone; G: representation/tokenization |
 | 11 | [CLIPasso: Semantically-Aware Object Sketching](https://doi.org/10.1145/3528223.3530068) | Method | O: initialization; O: objectives; O: representation |
 | 12 | [CLIPDraw: Exploring Text-To-Drawing Synthesis Through Language-Image Encoders](https://doi.org/10.52202/068431-0376) | Method | O: granularity; O: objectives; O: representation |
@@ -453,7 +446,7 @@ O = optimization facets; G = generative-model facets. An application/context ass
 | 27 | [Exploring the Capability of LLMs in Performing Low-Level Visual Analytic Tasks on SVG Data Visualizations](https://doi.org/10.1109/vis55277.2024.00033) | Analysis | Analysis; Evaluation / data / analysis |
 | 28 | [Segmentation-Guided Layer-Wise Image Vectorization with Gradient Fills](https://doi.org/10.1007/978-3-031-72684-2_10) | Method | O: initialization; O: granularity; O: objectives; O: representation |
 | 29 | [StrokeNUWA: Tokenizing Strokes for Vector Graphic Synthesis](https://proceedings.mlr.press/v235/tang24h.html) | Method | G: backbone; G: representation/tokenization |
-| 30 | [SuperSVG: Superpixel-Based Scalable Vector Graphics Synthesis](https://doi.org/10.1109/cvpr52733.2024.02351) | Method | O: granularity |
+| 30 | [SuperSVG: Superpixel-Based Scalable Vector Graphics Synthesis](https://doi.org/10.1109/cvpr52733.2024.02351) | Method | Hybrid; SVG |
 | 31 | [SVGDreamer: Text Guided SVG Generation with Diffusion Model](https://doi.org/10.1109/cvpr52733.2024.00435) | Method | O: initialization; O: granularity; O: objectives; O: representation |
 | 32 | [SVGEditBench: A Benchmark Dataset for Quantitative Assessment of LLM's SVG Editing Capabilities](https://doi.org/10.48550/arxiv.2404.13710) | Benchmark / Dataset | Benchmark; Evaluation / data / analysis |
 | 33 | [SVGFusion: A VAE-Diffusion Transformer for Vector Graphic Generation](https://arxiv.org/abs/2412.10437) | Method / Dataset | G: backbone |
@@ -463,14 +456,14 @@ O = optimization facets; G = generative-model facets. An application/context ass
 | 37 | [VGBench: Evaluating Large Language Models on Vector Graphics Understanding and Generation](https://aclanthology.org/2024.emnlp-main.213/) | Benchmark / Dataset | Benchmark; Evaluation / data / analysis |
 | 38 | [AniClipart: Clipart Animation with Text-to-Video Priors](https://doi.org/10.1007/s11263-024-02306-1) | Method | Optimization; SVG |
 | 39 | [Can Large Language Models Understand Symbolic Graphics Programs?](https://arxiv.org/abs/2408.08313) | Benchmark / Dataset, Method | Context; Text answers to symbolic-graphics questions |
-| 40 | [Chat2SVG: Vector Graphics Generation with Large Language Models and Image Diffusion Models](https://doi.org/10.1109/CVPR52734.2025.02206) | Method | O: initialization; O: representation |
+| 40 | [Chat2SVG: Vector Graphics Generation with Large Language Models and Image Diffusion Models](https://doi.org/10.1109/CVPR52734.2025.02206) | Method | Hybrid; SVG |
 | 41 | [Decomate: Leveraging Generative Models for Co-Creative SVG Animation](https://arxiv.org/abs/2511.06297) | System / Method | Generative; SVG |
 | 42 | [Empowering LLMs to Understand and Generate Complex Vector Graphics](https://doi.org/10.1109/cvpr52734.2025.01815) | Method / Dataset | G: backbone; G: representation/tokenization |
 | 43 | [From Text to Visuals: Using LLMs to Generate Math Diagrams with Vector Graphics](https://doi.org/10.1007/978-3-031-98459-4_24) | Method / Benchmark | Generative; SVG |
 | 44 | [Image Vectorization with Depth: Convexified Shape Layers with Depth Ordering](https://doi.org/10.1137/24m1692551) | Method | O: granularity; O: objectives |
 | 45 | [Layered Image Vectorization via Semantic Simplification](https://doi.org/10.1109/cvpr52734.2025.00724) | Method | O: initialization; O: granularity; O: objectives |
 | 46 | [LayerPeeler: Autoregressive Peeling for Layer-wise Image Vectorization](https://doi.org/10.1145/3757377.3763964) | Method | O: granularity; O: representation |
-| 47 | [LayerTracer: Cognitive-Aligned Layered SVG Synthesis via Diffusion Transformer](https://openaccess.thecvf.com/content/ICCV2025/html/Song_LayerTracer_Cognitive-Aligned_Layered_SVG_Synthesis_via_Diffusion_Transformer_ICCV_2025_paper.html) | Method / Dataset | G: backbone; O: objectives |
+| 47 | [LayerTracer: Cognitive-Aligned Layered SVG Synthesis via Diffusion Transformer](https://openaccess.thecvf.com/content/ICCV2025/html/Song_LayerTracer_Cognitive-Aligned_Layered_SVG_Synthesis_via_Diffusion_Transformer_ICCV_2025_paper.html) | Method / Dataset | G: backbone |
 | 48 | [Leveraging Large Language Models For Scalable Vector Graphics Processing: A Review](http://arxiv.org/abs/2503.04983v2) | Survey / Analysis | Survey; Literature synthesis |
 | 49 | [NeuralSVG: An Implicit Representation for Text-to-Vector Generation](https://openaccess.thecvf.com/content/ICCV2025/html/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.html) | Method | O: granularity; O: objectives; O: representation |
 | 50 | [OmniSVG: A Unified Scalable Vector Graphics Generation Model](https://doi.org/10.52202/085713-3791) | Method / Dataset, Benchmark | G: backbone; G: representation/tokenization |
@@ -498,7 +491,7 @@ O = optimization facets; G = generative-model facets. An application/context ass
 | 72 | [Reason-SVG: Enhancing Structured Reasoning for Vector Graphics Generation with Reinforcement Learning](https://arxiv.org/abs/2505.24499) | Method / Dataset | G: training |
 | 73 | [Reliable Reasoning in SVG-LLMs via Multi-Task Multi-Reward Reinforcement Learning](https://doi.org/10.1007/978-3-032-37271-0_36) | Method / Dataset, Benchmark | Generative; SVG |
 | 74 | [Semantic Document Derendering: SVG Reconstruction via Vision-Language Modeling](https://arxiv.org/abs/2511.13478) | Method / Dataset | Generative; SVG (with raster image assets) |
-| 75 | [SemLayer: Semantic-aware Generative Segmentation and Layer Construction for Abstract Icons](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SemLayer_Semantic-aware_Generative_Segmentation_and_Layer_Construction_for_Abstract_Icons_CVPR_2026_paper.html) | Method / Dataset, Benchmark | O: objectives |
+| 75 | [SemLayer: Semantic-aware Generative Segmentation and Layer Construction for Abstract Icons](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SemLayer_Semantic-aware_Generative_Segmentation_and_Layer_Construction_for_Abstract_Icons_CVPR_2026_paper.html) | Method / Dataset, Benchmark | G: backbone |
 | 76 | [Stroke Modeling Enables Vectorized Character Generation with Large Vectorized Glyph Model](https://openaccess.thecvf.com/content/WACV2026/html/Zhang_Stroke_Modeling_Enables_Vectorized_Character_Generation_with_Large_Vectorized_Glyph_WACV_2026_paper.html) | Method / Dataset | G: backbone |
 | 77 | [VAnim: Rendering-Aware Sparse State Modeling for Structure-Preserving Vector Animation](https://arxiv.org/abs/2605.01517) | Method / Dataset, Benchmark | G: backbone; G: representation/tokenization; G: training |
 | 78 | [VecGlypher: Unified Vector Glyph Generation with Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_VecGlypher_Unified_Vector_Glyph_Generation_with_Language_Models_CVPR_2026_paper.html) | Method | G: backbone |
